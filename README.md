@@ -4,6 +4,10 @@ Explore US municipal 311 requests about rats and rodents. Select cities, choose 
 
 [Open the atlas](https://murraykp.github.io/rat-report-atlas/) · [Coverage and source notes](COVERAGE.md) · [Machine-readable manifest](data/manifest.json)
 
+![Working atlas with a national selection of 311 reports](screenshots/national-atlas.png)
+
+[View the city-level map](screenshots/city-detail.png)
+
 ## Reading the numbers
 
 Each row represents a municipal request. For observations explicitly labeled as rat sightings, choose **Rat sighting**. A request for bait, a report of droppings, and a mixed rodent/insect infestation carry different information. The record list and export pair the standardized type with the city's original category. In New York, the original type includes both the complaint family and descriptor.
