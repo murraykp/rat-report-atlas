@@ -1,3 +1,6 @@
 Regional geography is simplified from Natural Earth 1:50m administrative boundaries with lakes, public domain.
 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_1_states_provinces_lakes.geojson
 https://www.naturalearthdata.com/about/terms-of-use/
+
+City reference rasters are rendered from U.S. Census Bureau TIGERweb Physical Features. They show roads, hydrology and park areas. Retrieved November 27, 2026. The registry contains the geographic bounds of each image.
+https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_PhysicalFeatures/MapServer

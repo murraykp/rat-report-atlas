@@ -8,12 +8,14 @@ Snapshot assembled 2026-11-27. Dates below are the first and last qualifying rec
 | Boston, MA | 2011-07-01 | 2026-11-26 | 51,803 | 51,182 | 621 |
 | Buffalo, NY | 2008-07-29 | 2026-11-26 | 37,239 | 35,674 | 1,565 |
 | Cambridge, MA | 2016-01-07 | 2026-11-23 | 4,898 | 4,898 | 0 |
+| Chicago, IL | 1999-11-29 | 2026-11-26 | 674,990 | 674,606 | 384 |
 | Cincinnati, OH | 2006-07-10 | 2026-11-25 | 5,274 | 5,274 | 0 |
 | Detroit, MI | 2017-06-14 | 2026-11-25 | 27,177 | 27,177 | 0 |
 | Evanston, IL | 2014-01-09 | 2022-02-22 | 4,169 | 4,164 | 5 |
 | Hartford, CT | 2015-07-06 | 2026-11-02 | 2,070 | 2,035 | 35 |
 | Kansas City, MO | 2007-01-04 | 2026-11-20 | 11,501 | 11,146 | 355 |
 | New Orleans, LA | 2013-05-08 | 2026-11-23 | 6,522 | 6,500 | 22 |
+| New York, NY | 2010-01-01 | 2026-11-26 | 458,445 | 455,194 | 3,251 |
 | Norfolk, VA | 2019-10-02 | 2026-11-24 | 2,012 | 0 | 2,012 |
 | Pittsburgh, PA | 2015-04-30 | 2026-11-24 | 8,465 | 8,384 | 81 |
 | San Francisco, CA | 2010-01-26 | 2026-11-25 | 5,746 | 4,645 | 1,101 |
@@ -30,6 +32,8 @@ Snapshot assembled 2026-11-27. Dates below are the first and last qualifying rec
 
 **Cambridge, MA.** Uses the Rodent Sighting category and identically titled uncategorized tickets. Species is unspecified. [Cambridge Commonwealth Connect Service Requests](<https://data.cambridgema.gov/d/2z9k-mv9g>)
 
+**Chicago, IL.** The historical baiting archive (97t6-zrhs) and nonlegacy 311 cases (v6vf-nfxy) use different request numbers. Excludes records the city marked duplicate. There is a gap between feeds around the 2018–19 changeover. Baiting requests describe a service. [Chicago Data Portal · 311 and historical rodent baiting](<https://data.cityofchicago.org/d/v6vf-nfxy>)
+
 **Cincinnati, OH.** Includes rat service codes and specifically labeled rodent complaints in food, restaurant and school settings. Mouse-only and mixed insect reports are excluded. [Cincinnati 311 (Non-Emergency) Service Requests](<https://data.cincinnati-oh.gov/d/gcej-gmiw>)
 
 **Detroit, MI.** Municipal Improve Detroit requests labeled Rodent Extermination. Service requests may cover rodents other than rats. [City of Detroit · Improve Detroit issues](<https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/improve_detroit/FeatureServer/0>)
@@ -41,6 +45,8 @@ Snapshot assembled 2026-11-27. Dates below are the first and last qualifying rec
 **Kansas City, MO.** Includes historic rat treatment and education requests (https://data.kcmo.org/d/7at3-sxhp) and the successor's Rats subtype. No matching archived records were found between June 2015 and the modern system's March 2021 start. [Kansas City 311 Call Center Reported Issues and historic Service Requests](<https://data.kcmo.org/d/d4px-6rwg>)
 
 **New Orleans, LA.** Includes the historic 2012–2018 system (https://data.nola.gov/d/3iz8-nghx). Migrated tickets retain their original dates and categories rather than the replacement system's 2019 import dates. Current complaint reasons distinguish rats from the combined mice and rats category. [New Orleans 311 OPCD Calls and historic 311 calls](<https://data.nola.gov/d/2jgv-pqrq>)
+
+**New York, NY.** Combines the 2010–2019 archive (76ig-c548) and 2020 onward (erm2-nwe9). Source category Rodent, excluding mouse-only sightings. Rat Sighting is a separate filter. Other descriptors include conditions that attract rodents. [NYC Open Data · 311 service requests](<https://data.cityofnewyork.us/d/erm2-nwe9>)
 
 **Norfolk, VA.** Rat Observed and Potential Rat Harborage have separate labels. Source provides address text without coordinates. Reports are included in totals and CSV without invented map points. [City of Norfolk · MyNorfolk service requests](<https://data.norfolk.gov/resource/nbyu-xjez.json>)
 

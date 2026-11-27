@@ -24,6 +24,8 @@ const model = {
 };
 const chunkCache = new Map();
 const perPage = 25;
+const roadLayers = new Map();
+let roadReferences = {};
 let map, dots, frame, lastTileSucceeded = false, tilesProblem = false;
 const count = n => number.format(n);
 const labelType = value => String(value || 'Unclassified');
@@ -44,12 +46,13 @@ function updateMapMessage() {
   else if (model.phase === 'error') mapMessage('The reports could not be loaded.');
   else if (!model.records.length) mapMessage('No reports match these filters.');
   else if (!model.mapped) mapMessage('These reports have no usable coordinates. Open Records to see them.');
-  else if (tilesProblem && !lastTileSucceeded) mapMessage('Street tiles are unavailable. Report locations are still shown.');
+  else if (tilesProblem && !lastTileSucceeded) mapMessage('Street tiles are unavailable. The reference map and report locations are still shown.');
   else mapMessage('');
 }
 
 function initMap() {
-  map = L.map('map', {maxZoom: 19, minZoom: 2, preferCanvas: true, scrollWheelZoom: false, zoomControl: false});
+  const motion=!window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  map = L.map('map', {maxZoom:19,minZoom:2,preferCanvas:true,scrollWheelZoom:false,zoomControl:false,zoomAnimation:motion,fadeAnimation:motion,markerZoomAnimation:motion});
   map.setView([39.8, -97.5], 4);
   L.control.zoom({position: 'topleft'}).addTo(map);
   L.control.scale({position: 'bottomleft', imperial: false}).addTo(map);
@@ -59,9 +62,14 @@ function initMap() {
     if (data) L.geoJSON(data, {pane:'regional', interactive:false, renderer: L.svg({pane:'regional'}),
       style: {fillColor:'#f0efdf', fillOpacity:1, color:'#a9b8a4', weight:1}}).addTo(map);
   }).catch(() => {});
+  map.createPane('city-reference');
+  map.getPane('city-reference').style.zIndex='195';
+  fetch('vendor/city-reference.json').then(response=>response.ok?response.json():{}).then(data=>{
+    roadReferences=data; drawReferences();
+  }).catch(()=>{});
   const tiles = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
     maxZoom: 19, keepBuffer: 1,
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · <a href="https://www.naturalearthdata.com/">Natural Earth</a>'
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · <a href="https://www.naturalearthdata.com/">Natural Earth</a> · <a href="https://tigerweb.geo.census.gov/tigerweb/">U.S. Census Bureau</a>'
   });
   tiles.on('tileload', () => {
     if (!lastTileSucceeded) { lastTileSucceeded = true; updateMapMessage(); }
@@ -74,12 +82,31 @@ function initMap() {
   map.on('moveend zoomend', queueDraw);
 }
 
+function drawReferences(){
+  if(!map)return;
+  const bounds=map.getBounds(),zoom=map.getZoom();
+  const selected=new Set((model.filter?.cities||[]).map(city=>city.id));
+  for(const [id,info] of Object.entries(roadReferences)){
+    const show=zoom>=8&&selected.has(id)&&bounds.intersects(info.bounds);
+    if(show&&!roadLayers.has(id)) {
+      const layer=L.layerGroup();
+      L.imageOverlay(info.file,info.bounds,{pane:'city-reference',className:'local-city-reference',interactive:false,opacity:.83}).addTo(layer);
+      L.marker(info.center,{pane:'city-reference',interactive:false,keyboard:false,icon:L.divIcon({
+        className:'reference-city-label',html:make('span',info.name),iconSize:[140,18],iconAnchor:[70,9]
+      })}).addTo(layer);
+      layer.addTo(map);roadLayers.set(id,layer);
+    } else if(!show&&roadLayers.has(id)){
+      roadLayers.get(id).remove();roadLayers.delete(id);
+    }
+  }
+}
+
 function recordPopup(group) {
   const wrap = make('div');
   if (group.items.length === 1) {
     const rec = group.items[0];
     wrap.append(make('strong', labelType(rec.row[5])), make('p', rec.city.name + ' · ' + prettyDate(rec.row[1])),
-      make('p', String(rec.row[4] || 'Category unavailable')), make('p', 'Record ' + rec.row[0]), externalLink('Source dataset ↗',recordUrl(rec)));
+      make('p', String(rec.row[4] || 'Category unavailable')), make('p', 'Record ' + rec.row[0]), externalLink('Open source ↗',recordUrl(rec)));
   } else {
     wrap.append(make('strong', count(group.items.length) + ' reports'), make('p', 'Grouped at this map scale.'));
     if (map.getZoom() < map.getMaxZoom()) {
@@ -99,6 +126,7 @@ function queueDraw() {
 }
 function drawPoints() {
   if (!map || !dots) return;
+  drawReferences();
   dots.clearLayers();
   if (!model.mapped || model.phase !== 'ready') return;
   const zoom = map.getZoom();
@@ -293,7 +321,7 @@ function renderList(){
     const description=make('td',labelType(r[5]));
     if(r[4]&&r[4]!==r[5])description.append(make('span',String(r[4]),'record-id'));
     description.append(make('span',String(r[0]),'record-id'));
-    const sourceLink=externalLink('Source dataset ↗',recordUrl(rec));sourceLink.classList.add('record-link');description.append(sourceLink);
+    const sourceLink=externalLink('Open source ↗',recordUrl(rec));sourceLink.classList.add('record-link');description.append(sourceLink);
     const loc=make('td',rec.worldX===null?'Unavailable':'');
     if(rec.worldX!==null) {
       const locate=make('button','Show on map','text-button');locate.type='button';
@@ -320,20 +348,48 @@ function csvValue(value){
   if(typeof value==='string'&&/^[=+\-@\t\r]/.test(text))text="'"+text;
   return '"'+text.replaceAll('"','""')+'"';
 }
-function exportRecords() {
+async function exportRecords() {
   if(model.phase!=='ready'||!model.filter||!model.records.length)return;
-  const header=['record_id','reported_date','city','state','latitude','longitude','original_type','standard_type','source_name','source_url'];
-  const parts=['\uFEFF',header.join(',')+'\r\n'];let buffer=[];
-  for(const rec of model.records){
-    const r=rec.row,c=rec.city;
-    buffer.push([r[0],r[1],c.name,c.state,r[2],r[3],r[4],r[5],c.source,recordUrl(rec)].map(csvValue).join(',')+'\r\n');
-    if(buffer.length>=1800){parts.push(buffer.join(''));buffer=[];}
+  const rows=model.records,filter=model.filter;
+  const filename='rat-reports_'+filter.from+'_'+filter.through+'.csv';
+  const header=['record_id','reported_date','city','state','latitude','longitude','original_type','standard_type','source_name','dataset_url','source_url'];
+  const parts=[];let writer;
+  try {
+    if(rows.length>100000 && typeof window.showSaveFilePicker==='function') {
+      try {
+        const file=await window.showSaveFilePicker({suggestedName:filename,types:[{description:'CSV records',accept:{'text/csv':['.csv']}}]});
+        writer=await file.createWritable();
+      } catch(error) {
+        if(error.name==='AbortError')return;
+        if(error.name!=='SecurityError'&&error.name!=='NotAllowedError')throw error;
+      }
+    }
+    const button=el('download');button.disabled=true;button.textContent='Preparing CSV…';
+    const write=async text=>{if(writer)await writer.write(text);else parts.push(new TextEncoder().encode(text));};
+    await write('\uFEFF'+header.join(',')+'\r\n');
+    for(let start=0;start<rows.length;start+=1800){
+      const lines=[];
+      for(const rec of rows.slice(start,start+1800)){
+        const r=rec.row,c=rec.city;
+        lines.push([r[0],r[1],c.name,c.state,r[2],r[3],r[4],r[5],c.source,c.url,recordUrl(rec)].map(csvValue).join(',')+'\r\n');
+      }
+      await write(lines.join(''));
+      if(start%9000===0&&rows.length>9000)await new Promise(done=>setTimeout(done,0));
+    }
+    if(writer)await writer.close();
+    else {
+      const url=URL.createObjectURL(new Blob(parts,{type:'text/csv;charset=utf-8'}));
+      const a=make('a');a.href=url;a.download=filename;document.body.append(a);a.click();a.remove();
+      setTimeout(()=>URL.revokeObjectURL(url),30000);
+    }
+    announce('Downloaded '+count(rows.length)+' matching records.');
+  } catch(error) {
+    if(writer)await writer.abort().catch(()=>{});
+    errorMessage('The CSV could not be saved. Try the download again.');
+  } finally {
+    el('download').innerHTML='<span aria-hidden="true">↓</span> Download CSV';
+    el('download').disabled=model.phase!=='ready'||!model.records.length;
   }
-  if(buffer.length)parts.push(buffer.join(''));
-  const url=URL.createObjectURL(new Blob(parts,{type:'text/csv;charset=utf-8'}));
-  const a=make('a');a.href=url;a.download='rat-reports_'+model.filter.from+'_'+model.filter.through+'.csv';
-  document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);
-  announce('Downloaded '+count(model.records.length)+' matching records.');
 }
 function bindControls() {
   el('filters').addEventListener('submit',e=>{e.preventDefault();applyFilters();});

@@ -1,0 +1,115 @@
+{
+  "name": "Chicago",
+  "state": "IL",
+  "center": [
+    41.88,
+    -87.63
+  ],
+  "source": "Chicago Data Portal · 311 and historical rodent baiting",
+  "url": "https://data.cityofchicago.org/d/v6vf-nfxy",
+  "notes": "The historical baiting archive (97t6-zrhs) and nonlegacy 311 cases (v6vf-nfxy) use different request numbers. Excludes records the city marked duplicate. There is a gap between feeds around the 2018–19 changeover. Baiting requests describe a service.",
+  "id": "chicago",
+  "minDate": "1999-11-29",
+  "maxDate": "2026-11-26",
+  "total": 674990,
+  "mapped": 674606,
+  "repeatedIds": 332,
+  "chunks": [
+    {
+      "year": 1999,
+      "path": "data/chicago/1999-d20138b13a72.json.gz",
+      "count": 1
+    },
+    {
+      "year": 2006,
+      "path": "data/chicago/2006-122c00c103d6.json.gz",
+      "count": 1
+    },
+    {
+      "year": 2010,
+      "path": "data/chicago/2010-3106488da1ac.json.gz",
+      "count": 117
+    },
+    {
+      "year": 2011,
+      "path": "data/chicago/2011-fea7be30abb2.json.gz",
+      "count": 31505
+    },
+    {
+      "year": 2012,
+      "path": "data/chicago/2012-8c821e1b8248.json.gz",
+      "count": 38067
+    },
+    {
+      "year": 2013,
+      "path": "data/chicago/2013-bfb034bb5f27.json.gz",
+      "count": 31255
+    },
+    {
+      "year": 2014,
+      "path": "data/chicago/2014-4754a1bf1a2c.json.gz",
+      "count": 30102
+    },
+    {
+      "year": 2015,
+      "path": "data/chicago/2015-c48169e9a73b.json.gz",
+      "count": 33536
+    },
+    {
+      "year": 2016,
+      "path": "data/chicago/2016-ffcfdea10834.json.gz",
+      "count": 46875
+    },
+    {
+      "year": 2017,
+      "path": "data/chicago/2017-cae933fd475a.json.gz",
+      "count": 49118
+    },
+    {
+      "year": 2018,
+      "path": "data/chicago/2018-b446503f8b27.json.gz",
+      "count": 37527
+    },
+    {
+      "year": 2019,
+      "path": "data/chicago/2019-3d003b2c7f41.json.gz",
+      "count": 39414
+    },
+    {
+      "year": 2020,
+      "path": "data/chicago/2020-45e670b3a273.json.gz",
+      "count": 51764
+    },
+    {
+      "year": 2021,
+      "path": "data/chicago/2021-6853579f91a2.json.gz",
+      "count": 61442
+    },
+    {
+      "year": 2022,
+      "path": "data/chicago/2022-dee61034ef96.json.gz",
+      "count": 47789
+    },
+    {
+      "year": 2023,
+      "path": "data/chicago/2023-a28d2bb475c8.json.gz",
+      "count": 47116
+    },
+    {
+      "year": 2024,
+      "path": "data/chicago/2024-555f394027c9.json.gz",
+      "count": 44560
+    },
+    {
+      "year": 2025,
+      "path": "data/chicago/2025-8273eb64b450.json.gz",
+      "count": 43083
+    },
+    {
+      "year": 2026,
+      "path": "data/chicago/2026-b55b6aa84d07.json.gz",
+      "count": 41718
+    }
+  ],
+  "refreshed": "2026-11-27"
+}

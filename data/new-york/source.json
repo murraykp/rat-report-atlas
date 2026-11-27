@@ -1,0 +1,105 @@
+{
+  "name": "New York",
+  "state": "NY",
+  "center": [
+    40.71,
+    -73.98
+  ],
+  "source": "NYC Open Data · 311 service requests",
+  "url": "https://data.cityofnewyork.us/d/erm2-nwe9",
+  "notes": "Combines the 2010–2019 archive (76ig-c548) and 2020 onward (erm2-nwe9). Source category Rodent, excluding mouse-only sightings. Rat Sighting is a separate filter. Other descriptors include conditions that attract rodents.",
+  "id": "new-york",
+  "minDate": "2010-01-01",
+  "maxDate": "2026-11-26",
+  "total": 458445,
+  "mapped": 455194,
+  "repeatedIds": 0,
+  "chunks": [
+    {
+      "year": 2010,
+      "path": "data/new-york/2010-cf07be27f8f6.json.gz",
+      "count": 18409
+    },
+    {
+      "year": 2011,
+      "path": "data/new-york/2011-1c712f9f13fd.json.gz",
+      "count": 17672
+    },
+    {
+      "year": 2012,
+      "path": "data/new-york/2012-52d95abe8bc4.json.gz",
+      "count": 17541
+    },
+    {
+      "year": 2013,
+      "path": "data/new-york/2013-ee3dc10bb95c.json.gz",
+      "count": 18853
+    },
+    {
+      "year": 2014,
+      "path": "data/new-york/2014-e98a7f3ecc2c.json.gz",
+      "count": 20522
+    },
+    {
+      "year": 2015,
+      "path": "data/new-york/2015-a14fc36a8554.json.gz",
+      "count": 24569
+    },
+    {
+      "year": 2016,
+      "path": "data/new-york/2016-12ce66b803f9.json.gz",
+      "count": 27145
+    },
+    {
+      "year": 2017,
+      "path": "data/new-york/2017-f82f033c8013.json.gz",
+      "count": 30064
+    },
+    {
+      "year": 2018,
+      "path": "data/new-york/2018-2a8f1f5a0089.json.gz",
+      "count": 27969
+    },
+    {
+      "year": 2019,
+      "path": "data/new-york/2019-b6c6e12b1568.json.gz",
+      "count": 27366
+    },
+    {
+      "year": 2020,
+      "path": "data/new-york/2020-6d109974129d.json.gz",
+      "count": 24421
+    },
+    {
+      "year": 2021,
+      "path": "data/new-york/2021-c3836f8075ca.json.gz",
+      "count": 35411
+    },
+    {
+      "year": 2022,
+      "path": "data/new-york/2022-d19f2b0d6181.json.gz",
+      "count": 37648
+    },
+    {
+      "year": 2023,
+      "path": "data/new-york/2023-e14fb49d6c34.json.gz",
+      "count": 38604
+    },
+    {
+      "year": 2024,
+      "path": "data/new-york/2024-132851dcc796.json.gz",
+      "count": 37679
+    },
+    {
+      "year": 2025,
+      "path": "data/new-york/2025-5a6a26cb487c.json.gz",
+      "count": 29914
+    },
+    {
+      "year": 2026,
+      "path": "data/new-york/2026-4220450e93b1.json.gz",
+      "count": 24658
+    }
+  ],
+  "refreshed": "2026-11-27"
+}
