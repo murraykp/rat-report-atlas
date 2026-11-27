@@ -20,7 +20,7 @@ function externalLink(label, url) {
 }
 const model = {
   manifest: null, records: [], mapped: 0, categories: new Set(), filter: null,
-  page: 0, group: null, view: 'map', phase: 'loading', version: 0
+  page: 0, group: null, view: 'map', phase: 'loading', dirty: false, version: 0
 };
 const chunkCache = new Map();
 const perPage = 25;
@@ -261,7 +261,7 @@ async function applyFilters() {
   }
   errorMessage('');
   const revision=++model.version;
-  model.phase='loading';model.group=null;model.page=0;
+  model.phase='loading';model.dirty=false;model.group=null;model.page=0;
   el('apply').disabled=true;el('download').disabled=true;el('total').textContent='…';el('location-count').textContent='Loading matching records…';
   el('place-title').textContent=cities.length===1?cities[0].name:'Selected cities';
   el('list-title').textContent='Matching records';el('list-count').textContent='Loading…';el('records').replaceChildren();el('page-no').textContent='';el('previous').disabled=true;el('next').disabled=true;el('clear-group').hidden=true;
@@ -349,7 +349,7 @@ function csvValue(value){
   return '"'+text.replaceAll('"','""')+'"';
 }
 async function exportRecords() {
-  if(model.phase!=='ready'||!model.filter||!model.records.length)return;
+  if(model.phase!=='ready'||model.dirty||!model.filter||!model.records.length)return;
   const rows=model.records,filter=model.filter;
   const filename='rat-reports_'+filter.from+'_'+filter.through+'.csv';
   const header=['record_id','reported_date','city','state','latitude','longitude','original_type','standard_type','source_name','dataset_url','source_url'];
@@ -388,13 +388,13 @@ async function exportRecords() {
     errorMessage('The CSV could not be saved. Try the download again.');
   } finally {
     el('download').innerHTML='<span aria-hidden="true">↓</span> Download CSV';
-    el('download').disabled=model.phase!=='ready'||!model.records.length;
+    el('download').disabled=model.phase!=='ready'||model.dirty||!model.records.length;
   }
 }
 function bindControls() {
   el('filters').addEventListener('submit',e=>{e.preventDefault();applyFilters();});
   el('filters').addEventListener('input',()=>{
-    errorMessage('');
+    model.dirty=true;errorMessage('');
     el('download').disabled=true;
     el('apply').disabled=false;
     if(model.phase==='loading'){model.version++;model.phase='dirty';}
