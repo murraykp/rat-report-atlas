@@ -1,0 +1,90 @@
+{
+  "name": "New Orleans",
+  "state": "LA",
+  "center": [
+    29.951,
+    -90.072
+  ],
+  "source": "New Orleans 311 OPCD Calls and historic 311 calls",
+  "url": "https://data.nola.gov/d/2jgv-pqrq",
+  "notes": "Includes the historic 2012–2018 system (https://data.nola.gov/d/3iz8-nghx). Migrated tickets retain their original dates and categories rather than the replacement system's 2019 import dates. Current complaint reasons distinguish rats from the combined mice and rats category.",
+  "id": "new-orleans",
+  "minDate": "2013-05-08",
+  "maxDate": "2026-11-23",
+  "total": 6522,
+  "mapped": 6500,
+  "repeatedIds": 0,
+  "chunks": [
+    {
+      "year": 2013,
+      "path": "data/new-orleans/2013-8d5ff2e7873c.json.gz",
+      "count": 738
+    },
+    {
+      "year": 2014,
+      "path": "data/new-orleans/2014-c37ee962ebb3.json.gz",
+      "count": 802
+    },
+    {
+      "year": 2015,
+      "path": "data/new-orleans/2015-a0e280befd0a.json.gz",
+      "count": 605
+    },
+    {
+      "year": 2016,
+      "path": "data/new-orleans/2016-c07699a84146.json.gz",
+      "count": 556
+    },
+    {
+      "year": 2017,
+      "path": "data/new-orleans/2017-395e1cb59b11.json.gz",
+      "count": 566
+    },
+    {
+      "year": 2018,
+      "path": "data/new-orleans/2018-554a2b2ab449.json.gz",
+      "count": 391
+    },
+    {
+      "year": 2019,
+      "path": "data/new-orleans/2019-32bfd709faee.json.gz",
+      "count": 412
+    },
+    {
+      "year": 2020,
+      "path": "data/new-orleans/2020-d3a9da314746.json.gz",
+      "count": 361
+    },
+    {
+      "year": 2021,
+      "path": "data/new-orleans/2021-5082c30d47c2.json.gz",
+      "count": 355
+    },
+    {
+      "year": 2022,
+      "path": "data/new-orleans/2022-c61cb7bb94fd.json.gz",
+      "count": 330
+    },
+    {
+      "year": 2023,
+      "path": "data/new-orleans/2023-2e0dd3f73943.json.gz",
+      "count": 298
+    },
+    {
+      "year": 2024,
+      "path": "data/new-orleans/2024-b7f5a2baa57a.json.gz",
+      "count": 288
+    },
+    {
+      "year": 2025,
+      "path": "data/new-orleans/2025-26dc97c5b80b.json.gz",
+      "count": 428
+    },
+    {
+      "year": 2026,
+      "path": "data/new-orleans/2026-6bb3c6a62110.json.gz",
+      "count": 392
+    }
+  ],
+  "refreshed": "2026-11-27"
+}

@@ -1,0 +1,115 @@
+{
+  "name": "Buffalo",
+  "state": "NY",
+  "center": [
+    42.886,
+    -78.879
+  ],
+  "source": "Open Data Buffalo 311 Service Requests",
+  "url": "https://data.buffalony.gov/d/3tj7-3tdz",
+  "notes": "Includes the July 2008 to May 2024 archive (https://data.buffalony.gov/d/whkc-e5vr) and its successor. Current duplicate-flagged cases and archival generic pest cases are excluded. Species is unspecified.",
+  "id": "buffalo",
+  "minDate": "2008-07-29",
+  "maxDate": "2026-11-26",
+  "total": 37239,
+  "mapped": 35674,
+  "repeatedIds": 0,
+  "chunks": [
+    {
+      "year": 2008,
+      "path": "data/buffalo/2008-e76b5b778d48.json.gz",
+      "count": 545
+    },
+    {
+      "year": 2009,
+      "path": "data/buffalo/2009-f7eff4c009a4.json.gz",
+      "count": 1260
+    },
+    {
+      "year": 2010,
+      "path": "data/buffalo/2010-042f81f1c7c6.json.gz",
+      "count": 1591
+    },
+    {
+      "year": 2011,
+      "path": "data/buffalo/2011-ff9e4c2d44ef.json.gz",
+      "count": 1401
+    },
+    {
+      "year": 2012,
+      "path": "data/buffalo/2012-a15e1548a481.json.gz",
+      "count": 1689
+    },
+    {
+      "year": 2013,
+      "path": "data/buffalo/2013-3c2db4a8a772.json.gz",
+      "count": 1414
+    },
+    {
+      "year": 2014,
+      "path": "data/buffalo/2014-e229c532efe3.json.gz",
+      "count": 1156
+    },
+    {
+      "year": 2015,
+      "path": "data/buffalo/2015-798e262274d6.json.gz",
+      "count": 1576
+    },
+    {
+      "year": 2016,
+      "path": "data/buffalo/2016-b7301ec74ff9.json.gz",
+      "count": 2376
+    },
+    {
+      "year": 2017,
+      "path": "data/buffalo/2017-babd91107f9b.json.gz",
+      "count": 2631
+    },
+    {
+      "year": 2018,
+      "path": "data/buffalo/2018-589951ef08bb.json.gz",
+      "count": 2654
+    },
+    {
+      "year": 2019,
+      "path": "data/buffalo/2019-c34e7e7c81b0.json.gz",
+      "count": 2441
+    },
+    {
+      "year": 2020,
+      "path": "data/buffalo/2020-d1c2890a8fae.json.gz",
+      "count": 2838
+    },
+    {
+      "year": 2021,
+      "path": "data/buffalo/2021-5b6ef3652e20.json.gz",
+      "count": 3114
+    },
+    {
+      "year": 2022,
+      "path": "data/buffalo/2022-7a12195241e0.json.gz",
+      "count": 2753
+    },
+    {
+      "year": 2023,
+      "path": "data/buffalo/2023-2cfb909f50aa.json.gz",
+      "count": 2281
+    },
+    {
+      "year": 2024,
+      "path": "data/buffalo/2024-4cbee9f6e531.json.gz",
+      "count": 2129
+    },
+    {
+      "year": 2025,
+      "path": "data/buffalo/2025-b5d13c2446e5.json.gz",
+      "count": 1785
+    },
+    {
+      "year": 2026,
+      "path": "data/buffalo/2026-722a521eb55f.json.gz",
+      "count": 1605
+    }
+  ],
+  "refreshed": "2026-11-27"
+}

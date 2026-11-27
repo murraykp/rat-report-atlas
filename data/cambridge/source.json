@@ -1,0 +1,75 @@
+{
+  "name": "Cambridge",
+  "state": "MA",
+  "center": [
+    42.374,
+    -71.11
+  ],
+  "source": "Cambridge Commonwealth Connect Service Requests",
+  "url": "https://data.cambridgema.gov/d/2z9k-mv9g",
+  "notes": "Uses the Rodent Sighting category and identically titled uncategorized tickets. Species is unspecified.",
+  "id": "cambridge",
+  "minDate": "2016-01-07",
+  "maxDate": "2026-11-23",
+  "total": 4898,
+  "mapped": 4898,
+  "repeatedIds": 0,
+  "chunks": [
+    {
+      "year": 2016,
+      "path": "data/cambridge/2016-af3cec050566.json.gz",
+      "count": 207
+    },
+    {
+      "year": 2017,
+      "path": "data/cambridge/2017-47fb3ebbc664.json.gz",
+      "count": 177
+    },
+    {
+      "year": 2018,
+      "path": "data/cambridge/2018-a6eef8772d1e.json.gz",
+      "count": 219
+    },
+    {
+      "year": 2019,
+      "path": "data/cambridge/2019-b56b6dac301d.json.gz",
+      "count": 234
+    },
+    {
+      "year": 2020,
+      "path": "data/cambridge/2020-45a10005fc7a.json.gz",
+      "count": 737
+    },
+    {
+      "year": 2021,
+      "path": "data/cambridge/2021-a677def64ad9.json.gz",
+      "count": 783
+    },
+    {
+      "year": 2022,
+      "path": "data/cambridge/2022-6cce9a069464.json.gz",
+      "count": 753
+    },
+    {
+      "year": 2023,
+      "path": "data/cambridge/2023-1515eeb70224.json.gz",
+      "count": 394
+    },
+    {
+      "year": 2024,
+      "path": "data/cambridge/2024-6757d70df077.json.gz",
+      "count": 470
+    },
+    {
+      "year": 2025,
+      "path": "data/cambridge/2025-eb0692f18779.json.gz",
+      "count": 473
+    },
+    {
+      "year": 2026,
+      "path": "data/cambridge/2026-e1bcbae8965e.json.gz",
+      "count": 451
+    }
+  ],
+  "refreshed": "2026-11-27"
+}

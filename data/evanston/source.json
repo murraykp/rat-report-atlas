@@ -1,0 +1,65 @@
+{
+  "name": "Evanston",
+  "state": "IL",
+  "center": [
+    42.046,
+    -87.687
+  ],
+  "source": "City of Evanston · 311 Service Requests (2013 to 2022)",
+  "url": "https://services3.arcgis.com/RVAJnWJd9M0xRdYG/arcgis/rest/services/311_Service_Requests_(2013_to_2022)/FeatureServer/0",
+  "notes": "Historical city archive. Separates the original Dead Rodent-Rat and Rodents- Rats request types. The archive stops in 2022 and cannot support a present-day trend.",
+  "id": "evanston",
+  "minDate": "2014-01-09",
+  "maxDate": "2022-02-22",
+  "total": 4169,
+  "mapped": 4164,
+  "repeatedIds": 4456,
+  "chunks": [
+    {
+      "year": 2014,
+      "path": "data/evanston/2014-1ba25f18b294.json.gz",
+      "count": 193
+    },
+    {
+      "year": 2015,
+      "path": "data/evanston/2015-51f3d96b71ac.json.gz",
+      "count": 413
+    },
+    {
+      "year": 2016,
+      "path": "data/evanston/2016-4285c3ee3558.json.gz",
+      "count": 635
+    },
+    {
+      "year": 2017,
+      "path": "data/evanston/2017-b1c79e3962ab.json.gz",
+      "count": 647
+    },
+    {
+      "year": 2018,
+      "path": "data/evanston/2018-d9654c606c8d.json.gz",
+      "count": 557
+    },
+    {
+      "year": 2019,
+      "path": "data/evanston/2019-184892927731.json.gz",
+      "count": 488
+    },
+    {
+      "year": 2020,
+      "path": "data/evanston/2020-1c02b98562a8.json.gz",
+      "count": 530
+    },
+    {
+      "year": 2021,
+      "path": "data/evanston/2021-0ab075b6bd57.json.gz",
+      "count": 677
+    },
+    {
+      "year": 2022,
+      "path": "data/evanston/2022-f932e1ee490a.json.gz",
+      "count": 29
+    }
+  ],
+  "refreshed": "2026-11-27"
+}

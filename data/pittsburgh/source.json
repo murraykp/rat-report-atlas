@@ -1,0 +1,80 @@
+{
+  "name": "Pittsburgh",
+  "state": "PA",
+  "center": [
+    40.441,
+    -79.996
+  ],
+  "source": "City of Pittsburgh 311 Data, Western Pennsylvania Regional Data Center",
+  "url": "https://data.wprdc.org/dataset/pittsburgh-311-data",
+  "notes": "Includes the city's Rodent Control subject. Public coordinates may be rounded or withheld.",
+  "id": "pittsburgh",
+  "minDate": "2015-04-30",
+  "maxDate": "2026-11-24",
+  "total": 8465,
+  "mapped": 8384,
+  "repeatedIds": 0,
+  "chunks": [
+    {
+      "year": 2015,
+      "path": "data/pittsburgh/2015-c452940734d9.json.gz",
+      "count": 401
+    },
+    {
+      "year": 2016,
+      "path": "data/pittsburgh/2016-f41fde1d84bd.json.gz",
+      "count": 756
+    },
+    {
+      "year": 2017,
+      "path": "data/pittsburgh/2017-4e9b956120ad.json.gz",
+      "count": 985
+    },
+    {
+      "year": 2018,
+      "path": "data/pittsburgh/2018-798995a4284a.json.gz",
+      "count": 902
+    },
+    {
+      "year": 2019,
+      "path": "data/pittsburgh/2019-408047bd27fc.json.gz",
+      "count": 835
+    },
+    {
+      "year": 2020,
+      "path": "data/pittsburgh/2020-c601438579e1.json.gz",
+      "count": 747
+    },
+    {
+      "year": 2021,
+      "path": "data/pittsburgh/2021-b38a3404dc16.json.gz",
+      "count": 756
+    },
+    {
+      "year": 2022,
+      "path": "data/pittsburgh/2022-d4ddd63d456c.json.gz",
+      "count": 749
+    },
+    {
+      "year": 2023,
+      "path": "data/pittsburgh/2023-24ac2440b316.json.gz",
+      "count": 707
+    },
+    {
+      "year": 2024,
+      "path": "data/pittsburgh/2024-70557e8d2647.json.gz",
+      "count": 563
+    },
+    {
+      "year": 2025,
+      "path": "data/pittsburgh/2025-7617df56ec75.json.gz",
+      "count": 534
+    },
+    {
+      "year": 2026,
+      "path": "data/pittsburgh/2026-18254d580783.json.gz",
+      "count": 530
+    }
+  ],
+  "refreshed": "2026-11-27"
+}

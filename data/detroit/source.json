@@ -1,0 +1,70 @@
+{
+  "name": "Detroit",
+  "state": "MI",
+  "center": [
+    42.33,
+    -83.05
+  ],
+  "source": "City of Detroit · Improve Detroit issues",
+  "url": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/improve_detroit/FeatureServer/0",
+  "notes": "Municipal Improve Detroit requests labeled Rodent Extermination. Service requests may cover rodents other than rats.",
+  "id": "detroit",
+  "minDate": "2017-06-14",
+  "maxDate": "2026-11-25",
+  "total": 27177,
+  "mapped": 27177,
+  "repeatedIds": 0,
+  "chunks": [
+    {
+      "year": 2017,
+      "path": "data/detroit/2017-15b5f3a8e965.json.gz",
+      "count": 3122
+    },
+    {
+      "year": 2018,
+      "path": "data/detroit/2018-3b77f27d8723.json.gz",
+      "count": 4242
+    },
+    {
+      "year": 2019,
+      "path": "data/detroit/2019-f2e5e832daa0.json.gz",
+      "count": 4066
+    },
+    {
+      "year": 2020,
+      "path": "data/detroit/2020-ffadf6fd5f07.json.gz",
+      "count": 2625
+    },
+    {
+      "year": 2021,
+      "path": "data/detroit/2021-f364e3385080.json.gz",
+      "count": 3188
+    },
+    {
+      "year": 2022,
+      "path": "data/detroit/2022-f93b17d5d227.json.gz",
+      "count": 2782
+    },
+    {
+      "year": 2023,
+      "path": "data/detroit/2023-41ec74e80b7d.json.gz",
+      "count": 1994
+    },
+    {
+      "year": 2024,
+      "path": "data/detroit/2024-68f392e785b2.json.gz",
+      "count": 1817
+    },
+    {
+      "year": 2025,
+      "path": "data/detroit/2025-9f74189a7fcc.json.gz",
+      "count": 1778
+    },
+    {
+      "year": 2026,
+      "path": "data/detroit/2026-5539c995c8b2.json.gz",
+      "count": 1563
+    }
+  ],
+  "refreshed": "2026-11-27"
+}

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore reported rat and rodent activity in municipal open data. Filter records by city, date and report type, then download the results.">
+  <meta name="theme-color" content="#f6f4ec">
+  <title>Rat Report Atlas</title>
+  <link rel="preload" href="vendor/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="vendor/leaflet.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="vendor/leaflet.js"></script>
+  <script defer src="provenance.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#explorer">Skip to explorer</a>
+  <header class="masthead">
+    <div class="bound masthead-inner">
+      <a class="identity" href="#top" aria-label="Rat Report Atlas home"><i class="atlas-symbol" aria-hidden="true"><b></b></i><span>Rat Report Atlas</span></a>
+      <nav aria-label="Primary"><a href="#explorer">Explorer</a><a href="#sources">Sources</a></nav>
+    </div>
+  </header>
+  <main id="top" class="bound">
+    <div class="intro">
+      <div><h1>Rat Report Atlas</h1><p>Explore where residents report rats and rodents, and where cities receive requests for pest control.</p></div>
+      <div class="edition" id="edition" hidden><span class="status-dot"></span><span id="updated"></span></div>
+    </div>
+    <section id="explorer" aria-label="Report explorer">
+      <div class="workbench">
+        <div class="atlas-panel">
+          <div class="panelbar">
+            <h2 id="place-title">Report map</h2>
+            <a class="mobile-filters" href="#filters-panel">Filters ↓</a><div class="switch" aria-label="View">
+              <button type="button" id="map-tab" aria-controls="map-panel" aria-pressed="true">Map</button>
+              <button type="button" id="list-tab" aria-controls="list-panel" aria-pressed="false">Records</button>
+            </div>
+          </div>
+          <div id="map-panel" class="map-panel">
+            <div id="map" aria-label="Interactive map of geocoded reports"></div>
+            <div class="map-tools"><button type="button" id="fit-map" title="Fit selected cities">Fit cities</button></div>
+            <div id="map-message" class="map-message" hidden></div>
+          </div>
+          <div id="list-panel" class="list-panel" hidden>
+            <div class="list-heading"><div><h3 id="list-title">Matching records</h3><p id="list-count"></p></div><button class="text-button" id="clear-group" type="button" hidden>All results</button></div>
+            <div class="table-wrap"><table><thead><tr><th scope="col">Date</th><th scope="col">City</th><th scope="col">Report type and ID</th><th scope="col">Location</th></tr></thead><tbody id="records"></tbody></table></div>
+            <div class="pagination"><button id="previous" type="button">Previous</button><span id="page-no"></span><button id="next" type="button">Next</button></div>
+          </div>
+          <div class="map-key"><span class="legend-dot"></span><span>One report</span><span class="legend-group">8</span><span>Grouped reports</span><span class="key-help">Select a group to explore it.</span></div>
+        </div>
+        <aside class="controls" id="filters-panel" aria-label="Report filters">
+          <div class="side-title"><h2>Filters</h2><button type="button" class="text-button" id="reset" disabled>Reset</button></div>
+          <form id="filters" novalidate>
+            <fieldset><legend>Cities</legend><details class="city-picker" id="city-picker">
+              <summary><span id="city-summary">Choose cities</span><span class="chevron" aria-hidden="true"></span></summary>
+              <div class="city-menu"><button id="toggle-cities" type="button" class="text-button" aria-controls="cities">Select all</button><div id="cities" class="cities"><span class="quiet">Loading cities…</span></div></div>
+            </details></fieldset>
+            <fieldset><legend>Report dates</legend><div class="dates"><label>From<input id="from" type="date" required></label><label>Through<input id="through" type="date" required></label></div><div class="date-shortcuts"><button type="button" class="text-button" id="recent">Last 30 days</button><span aria-hidden="true">·</span><button type="button" class="text-button" id="all-dates">All available dates</button></div></fieldset>
+            <label class="type-label" for="report-type">Report category</label><select id="report-type"><option value="">All categories</option></select>
+            <button type="submit" class="apply" id="apply" disabled>Apply filters <span aria-hidden="true">→</span></button>
+            <p id="validation" class="error" role="alert" hidden></p>
+          </form>
+          <div class="result-block">
+            <div class="result-top"><div><strong id="total">–</strong><span>matching reports</span></div></div>
+            <p id="location-count">Loading public records…</p>
+            <button class="export" id="download" type="button" disabled><span aria-hidden="true">↓</span> Download CSV</button>
+          </div>
+        </aside>
+      </div>
+      <p class="sr-only" id="status" aria-live="polite" aria-atomic="true"></p>
+      <noscript><p>This explorer needs JavaScript to read the public datasets and draw the map.</p></noscript>
+    </section>
+    <section id="sources" class="sources">
+      <div class="source-intro"><h2>Sources &amp; coverage</h2><p>Municipal agencies record sightings, complaints and service requests differently. A single report can describe more than one animal. Broad rodent categories can include mice.</p></div>
+      <div id="source-list" class="source-list"><p class="quiet">Loading source details…</p></div>
+    </section>
+  </main>
+  <footer class="bound"><span>Rat Report Atlas</span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>

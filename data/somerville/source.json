@@ -1,0 +1,80 @@
+{
+  "name": "Somerville",
+  "state": "MA",
+  "center": [
+    42.39,
+    -71.1
+  ],
+  "source": "City of Somerville · 311 Service, Information, and Feedback Requests",
+  "url": "https://data.somervillema.gov/resource/4pyi-uqq6.json",
+  "notes": "Includes Rats, assistance program requests and school rodent control. General program inquiries are excluded. No point coordinates are published. Included in totals and CSV.",
+  "id": "somerville",
+  "minDate": "2015-07-04",
+  "maxDate": "2026-11-23",
+  "total": 12728,
+  "mapped": 0,
+  "repeatedIds": 0,
+  "chunks": [
+    {
+      "year": 2015,
+      "path": "data/somerville/2015-6fbb10a82729.json.gz",
+      "count": 265
+    },
+    {
+      "year": 2016,
+      "path": "data/somerville/2016-9fe71eb8fe8b.json.gz",
+      "count": 593
+    },
+    {
+      "year": 2017,
+      "path": "data/somerville/2017-8c1fb8110891.json.gz",
+      "count": 635
+    },
+    {
+      "year": 2018,
+      "path": "data/somerville/2018-18be6c538309.json.gz",
+      "count": 799
+    },
+    {
+      "year": 2019,
+      "path": "data/somerville/2019-0c9e85369f6a.json.gz",
+      "count": 1045
+    },
+    {
+      "year": 2020,
+      "path": "data/somerville/2020-e7aa7cf28d50.json.gz",
+      "count": 1405
+    },
+    {
+      "year": 2021,
+      "path": "data/somerville/2021-fd77e4a8c822.json.gz",
+      "count": 2250
+    },
+    {
+      "year": 2022,
+      "path": "data/somerville/2022-742436391e17.json.gz",
+      "count": 1897
+    },
+    {
+      "year": 2023,
+      "path": "data/somerville/2023-3d7caf520cf9.json.gz",
+      "count": 1217
+    },
+    {
+      "year": 2024,
+      "path": "data/somerville/2024-932eab7e4302.json.gz",
+      "count": 907
+    },
+    {
+      "year": 2025,
+      "path": "data/somerville/2025-e051577d8466.json.gz",
+      "count": 881
+    },
+    {
+      "year": 2026,
+      "path": "data/somerville/2026-8c635af30480.json.gz",
+      "count": 834
+    }
+  ],
+  "refreshed": "2026-11-27"
+}

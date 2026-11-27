@@ -1,0 +1,90 @@
+{
+  "name": "Washington",
+  "state": "DC",
+  "center": [
+    38.9,
+    -77.02
+  ],
+  "source": "Open Data DC · Annual 311 City Service Requests",
+  "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/ServiceRequests/MapServer",
+  "notes": "Annual layers only, with rodent in the municipal service description. The 90-day and fiscal-year views repeat annual cases and are excluded. Includes inspection, treatment and vector-control requests.",
+  "id": "washington-dc",
+  "minDate": "2013-05-23",
+  "maxDate": "2026-11-26",
+  "total": 129717,
+  "mapped": 129717,
+  "repeatedIds": 0,
+  "chunks": [
+    {
+      "year": 2013,
+      "path": "data/washington-dc/2013-19deb3fb3731.json.gz",
+      "count": 202
+    },
+    {
+      "year": 2014,
+      "path": "data/washington-dc/2014-2cf1bce48406.json.gz",
+      "count": 920
+    },
+    {
+      "year": 2015,
+      "path": "data/washington-dc/2015-b24548b3dab4.json.gz",
+      "count": 1779
+    },
+    {
+      "year": 2016,
+      "path": "data/washington-dc/2016-84ffe12f7db7.json.gz",
+      "count": 3534
+    },
+    {
+      "year": 2017,
+      "path": "data/washington-dc/2017-7a920b21a2f7.json.gz",
+      "count": 5311
+    },
+    {
+      "year": 2018,
+      "path": "data/washington-dc/2018-79d54e5024a5.json.gz",
+      "count": 5716
+    },
+    {
+      "year": 2019,
+      "path": "data/washington-dc/2019-73097de98af9.json.gz",
+      "count": 6607
+    },
+    {
+      "year": 2020,
+      "path": "data/washington-dc/2020-df77e371017e.json.gz",
+      "count": 8750
+    },
+    {
+      "year": 2021,
+      "path": "data/washington-dc/2021-a353d1ec6d02.json.gz",
+      "count": 12209
+    },
+    {
+      "year": 2022,
+      "path": "data/washington-dc/2022-bbbd3fd1edc6.json.gz",
+      "count": 13477
+    },
+    {
+      "year": 2023,
+      "path": "data/washington-dc/2023-1fc6d0514ec1.json.gz",
+      "count": 17831
+    },
+    {
+      "year": 2024,
+      "path": "data/washington-dc/2024-8d6f62c28dad.json.gz",
+      "count": 16883
+    },
+    {
+      "year": 2025,
+      "path": "data/washington-dc/2025-1c989530e058.json.gz",
+      "count": 16684
+    },
+    {
+      "year": 2026,
+      "path": "data/washington-dc/2026-0db1f3f87c95.json.gz",
+      "count": 19814
+    }
+  ],
+  "refreshed": "2026-11-27"
+}

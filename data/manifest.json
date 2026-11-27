@@ -1,0 +1,1345 @@
+{
+  "updated": "2026-11-27",
+  "cities": [
+    {
+      "name": "Baltimore",
+      "state": "MD",
+      "center": [
+        39.2904,
+        -76.6122
+      ],
+      "source": "Open Baltimore · 311 Customer Service Requests",
+      "url": "https://data.baltimorecity.gov/search?q=311%20Customer%20Service%20Requests",
+      "notes": "Resident service categories include HCD-Rodents, SW-Rat Rubout and SW-Rat Rubout Follow-up. Each follow-up with its own 311 ticket is a separate service request. Proactive city treatments and alley work orders are excluded. Dates use Baltimore local time.",
+      "id": "baltimore",
+      "minDate": "2009-12-31",
+      "maxDate": "2026-11-25",
+      "total": 145183,
+      "mapped": 145091,
+      "repeatedIds": 0,
+      "chunks": [
+        {
+          "year": 2009,
+          "path": "data/baltimore/2009-41f9922b8d4b.json.gz",
+          "count": 1
+        },
+        {
+          "year": 2010,
+          "path": "data/baltimore/2010-68ec751d2b8b.json.gz",
+          "count": 9987
+        },
+        {
+          "year": 2011,
+          "path": "data/baltimore/2011-bd0987edd91b.json.gz",
+          "count": 9468
+        },
+        {
+          "year": 2012,
+          "path": "data/baltimore/2012-e1131feb9e88.json.gz",
+          "count": 10768
+        },
+        {
+          "year": 2013,
+          "path": "data/baltimore/2013-8c2ebd581946.json.gz",
+          "count": 10678
+        },
+        {
+          "year": 2014,
+          "path": "data/baltimore/2014-505b0b561739.json.gz",
+          "count": 9969
+        },
+        {
+          "year": 2015,
+          "path": "data/baltimore/2015-5677c49d6fb7.json.gz",
+          "count": 11489
+        },
+        {
+          "year": 2016,
+          "path": "data/baltimore/2016-f3329b05796f.json.gz",
+          "count": 10245
+        },
+        {
+          "year": 2017,
+          "path": "data/baltimore/2017-05a42eac6bf5.json.gz",
+          "count": 7893
+        },
+        {
+          "year": 2018,
+          "path": "data/baltimore/2018-4ab1a2f5e2da.json.gz",
+          "count": 6619
+        },
+        {
+          "year": 2019,
+          "path": "data/baltimore/2019-e0c97b89dbbb.json.gz",
+          "count": 6377
+        },
+        {
+          "year": 2020,
+          "path": "data/baltimore/2020-721e3d9d827b.json.gz",
+          "count": 6516
+        },
+        {
+          "year": 2021,
+          "path": "data/baltimore/2021-e867fa97c368.json.gz",
+          "count": 9812
+        },
+        {
+          "year": 2022,
+          "path": "data/baltimore/2022-80a361628e90.json.gz",
+          "count": 7944
+        },
+        {
+          "year": 2023,
+          "path": "data/baltimore/2023-27d5928207d1.json.gz",
+          "count": 7389
+        },
+        {
+          "year": 2024,
+          "path": "data/baltimore/2024-4e9a7d465a1d.json.gz",
+          "count": 6757
+        },
+        {
+          "year": 2025,
+          "path": "data/baltimore/2025-b098c1473c07.json.gz",
+          "count": 6019
+        },
+        {
+          "year": 2026,
+          "path": "data/baltimore/2026-ca7abbb93322.json.gz",
+          "count": 7252
+        }
+      ],
+      "refreshed": "2026-11-27"
+    },
+    {
+      "name": "Boston",
+      "state": "MA",
+      "center": [
+        42.3601,
+        -71.0589
+      ],
+      "source": "Analyze Boston · 311 Service Requests",
+      "url": "https://data.boston.gov/dataset/311-service-requests",
+      "notes": "Annual legacy 311 files include Rodent Activity and Rat Bite. The new system includes Rat Activity. Mouse-only and general pest requests are excluded. Distinct city case IDs are retained during the system transition.",
+      "id": "boston",
+      "minDate": "2011-07-01",
+      "maxDate": "2026-11-26",
+      "total": 51803,
+      "mapped": 51182,
+      "repeatedIds": 0,
+      "chunks": [
+        {
+          "year": 2011,
+          "path": "data/boston/2011-b6ae849f9473.json.gz",
+          "count": 809
+        },
+        {
+          "year": 2012,
+          "path": "data/boston/2012-a342968b75f2.json.gz",
+          "count": 2306
+        },
+        {
+          "year": 2013,
+          "path": "data/boston/2013-961a49439643.json.gz",
+          "count": 2112
+        },
+        {
+          "year": 2014,
+          "path": "data/boston/2014-657644fb4ba4.json.gz",
+          "count": 2142
+        },
+        {
+          "year": 2015,
+          "path": "data/boston/2015-c75a93746420.json.gz",
+          "count": 1972
+        },
+        {
+          "year": 2016,
+          "path": "data/boston/2016-e7fb6d1b2577.json.gz",
+          "count": 2789
+        },
+        {
+          "year": 2017,
+          "path": "data/boston/2017-c7d8684917a9.json.gz",
+          "count": 2930
+        },
+        {
+          "year": 2018,
+          "path": "data/boston/2018-372a0aa0617f.json.gz",
+          "count": 2592
+        },
+        {
+          "year": 2019,
+          "path": "data/boston/2019-ff8c4056c327.json.gz",
+          "count": 2368
+        },
+        {
+          "year": 2020,
+          "path": "data/boston/2020-db89090d665f.json.gz",
+          "count": 3514
+        },
+        {
+          "year": 2021,
+          "path": "data/boston/2021-99bfb32b7db7.json.gz",
+          "count": 3624
+        },
+        {
+          "year": 2022,
+          "path": "data/boston/2022-f4beb1cb5d24.json.gz",
+          "count": 4292
+        },
+        {
+          "year": 2023,
+          "path": "data/boston/2023-35675d4e8269.json.gz",
+          "count": 3946
+        },
+        {
+          "year": 2024,
+          "path": "data/boston/2024-36c83d2810ef.json.gz",
+          "count": 5036
+        },
+        {
+          "year": 2025,
+          "path": "data/boston/2025-75d2ee78c99b.json.gz",
+          "count": 5228
+        },
+        {
+          "year": 2026,
+          "path": "data/boston/2026-1d369253cb02.json.gz",
+          "count": 6143
+        }
+      ],
+      "refreshed": "2026-11-27"
+    },
+    {
+      "name": "Buffalo",
+      "state": "NY",
+      "center": [
+        42.886,
+        -78.879
+      ],
+      "source": "Open Data Buffalo 311 Service Requests",
+      "url": "https://data.buffalony.gov/d/3tj7-3tdz",
+      "notes": "Includes the July 2008 to May 2024 archive (https://data.buffalony.gov/d/whkc-e5vr) and its successor. Current duplicate-flagged cases and archival generic pest cases are excluded. Species is unspecified.",
+      "id": "buffalo",
+      "minDate": "2008-07-29",
+      "maxDate": "2026-11-26",
+      "total": 37239,
+      "mapped": 35674,
+      "repeatedIds": 0,
+      "chunks": [
+        {
+          "year": 2008,
+          "path": "data/buffalo/2008-e76b5b778d48.json.gz",
+          "count": 545
+        },
+        {
+          "year": 2009,
+          "path": "data/buffalo/2009-f7eff4c009a4.json.gz",
+          "count": 1260
+        },
+        {
+          "year": 2010,
+          "path": "data/buffalo/2010-042f81f1c7c6.json.gz",
+          "count": 1591
+        },
+        {
+          "year": 2011,
+          "path": "data/buffalo/2011-ff9e4c2d44ef.json.gz",
+          "count": 1401
+        },
+        {
+          "year": 2012,
+          "path": "data/buffalo/2012-a15e1548a481.json.gz",
+          "count": 1689
+        },
+        {
+          "year": 2013,
+          "path": "data/buffalo/2013-3c2db4a8a772.json.gz",
+          "count": 1414
+        },
+        {
+          "year": 2014,
+          "path": "data/buffalo/2014-e229c532efe3.json.gz",
+          "count": 1156
+        },
+        {
+          "year": 2015,
+          "path": "data/buffalo/2015-798e262274d6.json.gz",
+          "count": 1576
+        },
+        {
+          "year": 2016,
+          "path": "data/buffalo/2016-b7301ec74ff9.json.gz",
+          "count": 2376
+        },
+        {
+          "year": 2017,
+          "path": "data/buffalo/2017-babd91107f9b.json.gz",
+          "count": 2631
+        },
+        {
+          "year": 2018,
+          "path": "data/buffalo/2018-589951ef08bb.json.gz",
+          "count": 2654
+        },
+        {
+          "year": 2019,
+          "path": "data/buffalo/2019-c34e7e7c81b0.json.gz",
+          "count": 2441
+        },
+        {
+          "year": 2020,
+          "path": "data/buffalo/2020-d1c2890a8fae.json.gz",
+          "count": 2838
+        },
+        {
+          "year": 2021,
+          "path": "data/buffalo/2021-5b6ef3652e20.json.gz",
+          "count": 3114
+        },
+        {
+          "year": 2022,
+          "path": "data/buffalo/2022-7a12195241e0.json.gz",
+          "count": 2753
+        },
+        {
+          "year": 2023,
+          "path": "data/buffalo/2023-2cfb909f50aa.json.gz",
+          "count": 2281
+        },
+        {
+          "year": 2024,
+          "path": "data/buffalo/2024-4cbee9f6e531.json.gz",
+          "count": 2129
+        },
+        {
+          "year": 2025,
+          "path": "data/buffalo/2025-b5d13c2446e5.json.gz",
+          "count": 1785
+        },
+        {
+          "year": 2026,
+          "path": "data/buffalo/2026-722a521eb55f.json.gz",
+          "count": 1605
+        }
+      ],
+      "refreshed": "2026-11-27"
+    },
+    {
+      "name": "Cambridge",
+      "state": "MA",
+      "center": [
+        42.374,
+        -71.11
+      ],
+      "source": "Cambridge Commonwealth Connect Service Requests",
+      "url": "https://data.cambridgema.gov/d/2z9k-mv9g",
+      "notes": "Uses the Rodent Sighting category and identically titled uncategorized tickets. Species is unspecified.",
+      "id": "cambridge",
+      "minDate": "2016-01-07",
+      "maxDate": "2026-11-23",
+      "total": 4898,
+      "mapped": 4898,
+      "repeatedIds": 0,
+      "chunks": [
+        {
+          "year": 2016,
+          "path": "data/cambridge/2016-af3cec050566.json.gz",
+          "count": 207
+        },
+        {
+          "year": 2017,
+          "path": "data/cambridge/2017-47fb3ebbc664.json.gz",
+          "count": 177
+        },
+        {
+          "year": 2018,
+          "path": "data/cambridge/2018-a6eef8772d1e.json.gz",
+          "count": 219
+        },
+        {
+          "year": 2019,
+          "path": "data/cambridge/2019-b56b6dac301d.json.gz",
+          "count": 234
+        },
+        {
+          "year": 2020,
+          "path": "data/cambridge/2020-45a10005fc7a.json.gz",
+          "count": 737
+        },
+        {
+          "year": 2021,
+          "path": "data/cambridge/2021-a677def64ad9.json.gz",
+          "count": 783
+        },
+        {
+          "year": 2022,
+          "path": "data/cambridge/2022-6cce9a069464.json.gz",
+          "count": 753
+        },
+        {
+          "year": 2023,
+          "path": "data/cambridge/2023-1515eeb70224.json.gz",
+          "count": 394
+        },
+        {
+          "year": 2024,
+          "path": "data/cambridge/2024-6757d70df077.json.gz",
+          "count": 470
+        },
+        {
+          "year": 2025,
+          "path": "data/cambridge/2025-eb0692f18779.json.gz",
+          "count": 473
+        },
+        {
+          "year": 2026,
+          "path": "data/cambridge/2026-e1bcbae8965e.json.gz",
+          "count": 451
+        }
+      ],
+      "refreshed": "2026-11-27"
+    },
+    {
+      "name": "Cincinnati",
+      "state": "OH",
+      "center": [
+        39.103,
+        -84.512
+      ],
+      "source": "Cincinnati 311 (Non-Emergency) Service Requests",
+      "url": "https://data.cincinnati-oh.gov/d/gcej-gmiw",
+      "notes": "Includes rat service codes and specifically labeled rodent complaints in food, restaurant and school settings. Mouse-only and mixed insect reports are excluded.",
+      "id": "cincinnati",
+      "minDate": "2006-07-10",
+      "maxDate": "2026-11-25",
+      "total": 5274,
+      "mapped": 5274,
+      "repeatedIds": 0,
+      "chunks": [
+        {
+          "year": 2006,
+          "path": "data/cincinnati/2006-61dbd2827e90.json.gz",
+          "count": 10
+        },
+        {
+          "year": 2007,
+          "path": "data/cincinnati/2007-e2f5468d5902.json.gz",
+          "count": 232
+        },
+        {
+          "year": 2008,
+          "path": "data/cincinnati/2008-522d6d7a0ce0.json.gz",
+          "count": 248
+        },
+        {
+          "year": 2009,
+          "path": "data/cincinnati/2009-91157939449a.json.gz",
+          "count": 213
+        },
+        {
+          "year": 2010,
+          "path": "data/cincinnati/2010-bac77579c077.json.gz",
+          "count": 294
+        },
+        {
+          "year": 2011,
+          "path": "data/cincinnati/2011-20e7416d0d48.json.gz",
+          "count": 227
+        },
+        {
+          "year": 2012,
+          "path": "data/cincinnati/2012-ca993d717676.json.gz",
+          "count": 235
+        },
+        {
+          "year": 2013,
+          "path": "data/cincinnati/2013-a7d879ebd67c.json.gz",
+          "count": 319
+        },
+        {
+          "year": 2014,
+          "path": "data/cincinnati/2014-895faabfd79b.json.gz",
+          "count": 239
+        },
+        {
+          "year": 2015,
+          "path": "data/cincinnati/2015-56b2455b7b65.json.gz",
+          "count": 209
+        },
+        {
+          "year": 2016,
+          "path": "data/cincinnati/2016-e2575e103c56.json.gz",
+          "count": 293
+        },
+        {
+          "year": 2017,
+          "path": "data/cincinnati/2017-24514bbc17a9.json.gz",
+          "count": 290
+        },
+        {
+          "year": 2018,
+          "path": "data/cincinnati/2018-ba8b6acc86ac.json.gz",
+          "count": 301
+        },
+        {
+          "year": 2019,
+          "path": "data/cincinnati/2019-01c0f05f3311.json.gz",
+          "count": 302
+        },
+        {
+          "year": 2020,
+          "path": "data/cincinnati/2020-4fde30682d10.json.gz",
+          "count": 277
+        },
+        {
+          "year": 2021,
+          "path": "data/cincinnati/2021-113386fb3b58.json.gz",
+          "count": 326
+        },
+        {
+          "year": 2022,
+          "path": "data/cincinnati/2022-4f27174ea220.json.gz",
+          "count": 271
+        },
+        {
+          "year": 2023,
+          "path": "data/cincinnati/2023-4ec3f0bc7b5b.json.gz",
+          "count": 259
+        },
+        {
+          "year": 2024,
+          "path": "data/cincinnati/2024-bf9e9d0b5997.json.gz",
+          "count": 228
+        },
+        {
+          "year": 2025,
+          "path": "data/cincinnati/2025-3e21b6cc41e9.json.gz",
+          "count": 225
+        },
+        {
+          "year": 2026,
+          "path": "data/cincinnati/2026-463d15674241.json.gz",
+          "count": 276
+        }
+      ],
+      "refreshed": "2026-11-27"
+    },
+    {
+      "name": "Detroit",
+      "state": "MI",
+      "center": [
+        42.33,
+        -83.05
+      ],
+      "source": "City of Detroit · Improve Detroit issues",
+      "url": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/improve_detroit/FeatureServer/0",
+      "notes": "Municipal Improve Detroit requests labeled Rodent Extermination. Service requests may cover rodents other than rats.",
+      "id": "detroit",
+      "minDate": "2017-06-14",
+      "maxDate": "2026-11-25",
+      "total": 27177,
+      "mapped": 27177,
+      "repeatedIds": 0,
+      "chunks": [
+        {
+          "year": 2017,
+          "path": "data/detroit/2017-15b5f3a8e965.json.gz",
+          "count": 3122
+        },
+        {
+          "year": 2018,
+          "path": "data/detroit/2018-3b77f27d8723.json.gz",
+          "count": 4242
+        },
+        {
+          "year": 2019,
+          "path": "data/detroit/2019-f2e5e832daa0.json.gz",
+          "count": 4066
+        },
+        {
+          "year": 2020,
+          "path": "data/detroit/2020-ffadf6fd5f07.json.gz",
+          "count": 2625
+        },
+        {
+          "year": 2021,
+          "path": "data/detroit/2021-f364e3385080.json.gz",
+          "count": 3188
+        },
+        {
+          "year": 2022,
+          "path": "data/detroit/2022-f93b17d5d227.json.gz",
+          "count": 2782
+        },
+        {
+          "year": 2023,
+          "path": "data/detroit/2023-41ec74e80b7d.json.gz",
+          "count": 1994
+        },
+        {
+          "year": 2024,
+          "path": "data/detroit/2024-68f392e785b2.json.gz",
+          "count": 1817
+        },
+        {
+          "year": 2025,
+          "path": "data/detroit/2025-9f74189a7fcc.json.gz",
+          "count": 1778
+        },
+        {
+          "year": 2026,
+          "path": "data/detroit/2026-5539c995c8b2.json.gz",
+          "count": 1563
+        }
+      ],
+      "refreshed": "2026-11-27"
+    },
+    {
+      "name": "Evanston",
+      "state": "IL",
+      "center": [
+        42.046,
+        -87.687
+      ],
+      "source": "City of Evanston · 311 Service Requests (2013 to 2022)",
+      "url": "https://services3.arcgis.com/RVAJnWJd9M0xRdYG/arcgis/rest/services/311_Service_Requests_(2013_to_2022)/FeatureServer/0",
+      "notes": "Historical city archive. Separates the original Dead Rodent-Rat and Rodents- Rats request types. The archive stops in 2022 and cannot support a present-day trend.",
+      "id": "evanston",
+      "minDate": "2014-01-09",
+      "maxDate": "2022-02-22",
+      "total": 4169,
+      "mapped": 4164,
+      "repeatedIds": 4456,
+      "chunks": [
+        {
+          "year": 2014,
+          "path": "data/evanston/2014-1ba25f18b294.json.gz",
+          "count": 193
+        },
+        {
+          "year": 2015,
+          "path": "data/evanston/2015-51f3d96b71ac.json.gz",
+          "count": 413
+        },
+        {
+          "year": 2016,
+          "path": "data/evanston/2016-4285c3ee3558.json.gz",
+          "count": 635
+        },
+        {
+          "year": 2017,
+          "path": "data/evanston/2017-b1c79e3962ab.json.gz",
+          "count": 647
+        },
+        {
+          "year": 2018,
+          "path": "data/evanston/2018-d9654c606c8d.json.gz",
+          "count": 557
+        },
+        {
+          "year": 2019,
+          "path": "data/evanston/2019-184892927731.json.gz",
+          "count": 488
+        },
+        {
+          "year": 2020,
+          "path": "data/evanston/2020-1c02b98562a8.json.gz",
+          "count": 530
+        },
+        {
+          "year": 2021,
+          "path": "data/evanston/2021-0ab075b6bd57.json.gz",
+          "count": 677
+        },
+        {
+          "year": 2022,
+          "path": "data/evanston/2022-f932e1ee490a.json.gz",
+          "count": 29
+        }
+      ],
+      "refreshed": "2026-11-27"
+    },
+    {
+      "name": "Hartford",
+      "state": "CT",
+      "center": [
+        41.76,
+        -72.68
+      ],
+      "source": "City of Hartford · Service Requests",
+      "url": "https://utility.arcgis.com/usrsvcs/servers/fa056981accc4bb993ff2f85573bf7dd/rest/services/Service_Requests_2015_to_Current/FeatureServer",
+      "notes": "Annual layers of externally reported rodent complaints. Uses the city record number across layers and the published opened date. Geometry comes directly from the city layer.",
+      "id": "hartford",
+      "minDate": "2015-07-06",
+      "maxDate": "2026-11-02",
+      "total": 2070,
+      "mapped": 2035,
+      "repeatedIds": 0,
+      "chunks": [
+        {
+          "year": 2015,
+          "path": "data/hartford/2015-c62970f28ac3.json.gz",
+          "count": 48
+        },
+        {
+          "year": 2016,
+          "path": "data/hartford/2016-6e22056bc672.json.gz",
+          "count": 131
+        },
+        {
+          "year": 2017,
+          "path": "data/hartford/2017-0e8a1f118357.json.gz",
+          "count": 126
+        },
+        {
+          "year": 2018,
+          "path": "data/hartford/2018-f439330384ec.json.gz",
+          "count": 144
+        },
+        {
+          "year": 2019,
+          "path": "data/hartford/2019-4b11a81b847b.json.gz",
+          "count": 159
+        },
+        {
+          "year": 2020,
+          "path": "data/hartford/2020-41c20141dfa7.json.gz",
+          "count": 190
+        },
+        {
+          "year": 2021,
+          "path": "data/hartford/2021-15ecf9649922.json.gz",
+          "count": 165
+        },
+        {
+          "year": 2022,
+          "path": "data/hartford/2022-65ba5ebc5631.json.gz",
+          "count": 204
+        },
+        {
+          "year": 2023,
+          "path": "data/hartford/2023-abd16677cbe9.json.gz",
+          "count": 229
+        },
+        {
+          "year": 2024,
+          "path": "data/hartford/2024-991768c751b0.json.gz",
+          "count": 245
+        },
+        {
+          "year": 2025,
+          "path": "data/hartford/2025-53a5c59ee41a.json.gz",
+          "count": 209
+        },
+        {
+          "year": 2026,
+          "path": "data/hartford/2026-76cd2dabaa82.json.gz",
+          "count": 220
+        }
+      ],
+      "refreshed": "2026-11-27"
+    },
+    {
+      "name": "Kansas City",
+      "state": "MO",
+      "center": [
+        39.1,
+        -94.579
+      ],
+      "source": "Kansas City 311 Call Center Reported Issues and historic Service Requests",
+      "url": "https://data.kcmo.org/d/d4px-6rwg",
+      "notes": "Includes historic rat treatment and education requests (https://data.kcmo.org/d/7at3-sxhp) and the successor's Rats subtype. No matching archived records were found between June 2015 and the modern system's March 2021 start.",
+      "id": "kansas-city",
+      "minDate": "2007-01-04",
+      "maxDate": "2026-11-20",
+      "total": 11501,
+      "mapped": 11146,
+      "repeatedIds": 0,
+      "chunks": [
+        {
+          "year": 2007,
+          "path": "data/kansas-city/2007-9b6546a29fc9.json.gz",
+          "count": 583
+        },
+        {
+          "year": 2008,
+          "path": "data/kansas-city/2008-6811a71240d1.json.gz",
+          "count": 1056
+        },
+        {
+          "year": 2009,
+          "path": "data/kansas-city/2009-efded62faa6b.json.gz",
+          "count": 956
+        },
+        {
+          "year": 2010,
+          "path": "data/kansas-city/2010-3a99309832b2.json.gz",
+          "count": 996
+        },
+        {
+          "year": 2011,
+          "path": "data/kansas-city/2011-3cd4d324ed08.json.gz",
+          "count": 1047
+        },
+        {
+          "year": 2012,
+          "path": "data/kansas-city/2012-183e368a5bfb.json.gz",
+          "count": 1063
+        },
+        {
+          "year": 2013,
+          "path": "data/kansas-city/2013-263fd858b65f.json.gz",
+          "count": 979
+        },
+        {
+          "year": 2014,
+          "path": "data/kansas-city/2014-25fefbba8127.json.gz",
+          "count": 1034
+        },
+        {
+          "year": 2015,
+          "path": "data/kansas-city/2015-c420b1178ff0.json.gz",
+          "count": 392
+        },
+        {
+          "year": 2021,
+          "path": "data/kansas-city/2021-5454d88f5039.json.gz",
+          "count": 707
+        },
+        {
+          "year": 2022,
+          "path": "data/kansas-city/2022-99d5b209ca2f.json.gz",
+          "count": 714
+        },
+        {
+          "year": 2023,
+          "path": "data/kansas-city/2023-e0430d08d916.json.gz",
+          "count": 626
+        },
+        {
+          "year": 2024,
+          "path": "data/kansas-city/2024-0d75fcbe0dd9.json.gz",
+          "count": 528
+        },
+        {
+          "year": 2025,
+          "path": "data/kansas-city/2025-dd759d9849b1.json.gz",
+          "count": 476
+        },
+        {
+          "year": 2026,
+          "path": "data/kansas-city/2026-eccd4bfa0da6.json.gz",
+          "count": 344
+        }
+      ],
+      "refreshed": "2026-11-27"
+    },
+    {
+      "name": "New Orleans",
+      "state": "LA",
+      "center": [
+        29.951,
+        -90.072
+      ],
+      "source": "New Orleans 311 OPCD Calls and historic 311 calls",
+      "url": "https://data.nola.gov/d/2jgv-pqrq",
+      "notes": "Includes the historic 2012–2018 system (https://data.nola.gov/d/3iz8-nghx). Migrated tickets retain their original dates and categories rather than the replacement system's 2019 import dates. Current complaint reasons distinguish rats from the combined mice and rats category.",
+      "id": "new-orleans",
+      "minDate": "2013-05-08",
+      "maxDate": "2026-11-23",
+      "total": 6522,
+      "mapped": 6500,
+      "repeatedIds": 0,
+      "chunks": [
+        {
+          "year": 2013,
+          "path": "data/new-orleans/2013-8d5ff2e7873c.json.gz",
+          "count": 738
+        },
+        {
+          "year": 2014,
+          "path": "data/new-orleans/2014-c37ee962ebb3.json.gz",
+          "count": 802
+        },
+        {
+          "year": 2015,
+          "path": "data/new-orleans/2015-a0e280befd0a.json.gz",
+          "count": 605
+        },
+        {
+          "year": 2016,
+          "path": "data/new-orleans/2016-c07699a84146.json.gz",
+          "count": 556
+        },
+        {
+          "year": 2017,
+          "path": "data/new-orleans/2017-395e1cb59b11.json.gz",
+          "count": 566
+        },
+        {
+          "year": 2018,
+          "path": "data/new-orleans/2018-554a2b2ab449.json.gz",
+          "count": 391
+        },
+        {
+          "year": 2019,
+          "path": "data/new-orleans/2019-32bfd709faee.json.gz",
+          "count": 412
+        },
+        {
+          "year": 2020,
+          "path": "data/new-orleans/2020-d3a9da314746.json.gz",
+          "count": 361
+        },
+        {
+          "year": 2021,
+          "path": "data/new-orleans/2021-5082c30d47c2.json.gz",
+          "count": 355
+        },
+        {
+          "year": 2022,
+          "path": "data/new-orleans/2022-c61cb7bb94fd.json.gz",
+          "count": 330
+        },
+        {
+          "year": 2023,
+          "path": "data/new-orleans/2023-2e0dd3f73943.json.gz",
+          "count": 298
+        },
+        {
+          "year": 2024,
+          "path": "data/new-orleans/2024-b7f5a2baa57a.json.gz",
+          "count": 288
+        },
+        {
+          "year": 2025,
+          "path": "data/new-orleans/2025-26dc97c5b80b.json.gz",
+          "count": 428
+        },
+        {
+          "year": 2026,
+          "path": "data/new-orleans/2026-6bb3c6a62110.json.gz",
+          "count": 392
+        }
+      ],
+      "refreshed": "2026-11-27"
+    },
+    {
+      "name": "Norfolk",
+      "state": "VA",
+      "center": [
+        36.85,
+        -76.29
+      ],
+      "source": "City of Norfolk · MyNorfolk service requests",
+      "url": "https://data.norfolk.gov/resource/nbyu-xjez.json",
+      "notes": "Rat Observed and Potential Rat Harborage have separate labels. Source provides address text without coordinates. Reports are included in totals and CSV without invented map points.",
+      "id": "norfolk",
+      "minDate": "2019-10-02",
+      "maxDate": "2026-11-24",
+      "total": 2012,
+      "mapped": 0,
+      "repeatedIds": 0,
+      "chunks": [
+        {
+          "year": 2019,
+          "path": "data/norfolk/2019-4b4f3e870556.json.gz",
+          "count": 34
+        },
+        {
+          "year": 2020,
+          "path": "data/norfolk/2020-fe25ea15e006.json.gz",
+          "count": 229
+        },
+        {
+          "year": 2021,
+          "path": "data/norfolk/2021-19d8e1696461.json.gz",
+          "count": 231
+        },
+        {
+          "year": 2022,
+          "path": "data/norfolk/2022-b9bcf8129bf0.json.gz",
+          "count": 298
+        },
+        {
+          "year": 2023,
+          "path": "data/norfolk/2023-dcf74a3044b4.json.gz",
+          "count": 329
+        },
+        {
+          "year": 2024,
+          "path": "data/norfolk/2024-f7d71af8fc24.json.gz",
+          "count": 316
+        },
+        {
+          "year": 2025,
+          "path": "data/norfolk/2025-3eabeeb446fd.json.gz",
+          "count": 280
+        },
+        {
+          "year": 2026,
+          "path": "data/norfolk/2026-f964b24fb350.json.gz",
+          "count": 295
+        }
+      ],
+      "refreshed": "2026-11-27"
+    },
+    {
+      "name": "Pittsburgh",
+      "state": "PA",
+      "center": [
+        40.441,
+        -79.996
+      ],
+      "source": "City of Pittsburgh 311 Data, Western Pennsylvania Regional Data Center",
+      "url": "https://data.wprdc.org/dataset/pittsburgh-311-data",
+      "notes": "Includes the city's Rodent Control subject. Public coordinates may be rounded or withheld.",
+      "id": "pittsburgh",
+      "minDate": "2015-04-30",
+      "maxDate": "2026-11-24",
+      "total": 8465,
+      "mapped": 8384,
+      "repeatedIds": 0,
+      "chunks": [
+        {
+          "year": 2015,
+          "path": "data/pittsburgh/2015-c452940734d9.json.gz",
+          "count": 401
+        },
+        {
+          "year": 2016,
+          "path": "data/pittsburgh/2016-f41fde1d84bd.json.gz",
+          "count": 756
+        },
+        {
+          "year": 2017,
+          "path": "data/pittsburgh/2017-4e9b956120ad.json.gz",
+          "count": 985
+        },
+        {
+          "year": 2018,
+          "path": "data/pittsburgh/2018-798995a4284a.json.gz",
+          "count": 902
+        },
+        {
+          "year": 2019,
+          "path": "data/pittsburgh/2019-408047bd27fc.json.gz",
+          "count": 835
+        },
+        {
+          "year": 2020,
+          "path": "data/pittsburgh/2020-c601438579e1.json.gz",
+          "count": 747
+        },
+        {
+          "year": 2021,
+          "path": "data/pittsburgh/2021-b38a3404dc16.json.gz",
+          "count": 756
+        },
+        {
+          "year": 2022,
+          "path": "data/pittsburgh/2022-d4ddd63d456c.json.gz",
+          "count": 749
+        },
+        {
+          "year": 2023,
+          "path": "data/pittsburgh/2023-24ac2440b316.json.gz",
+          "count": 707
+        },
+        {
+          "year": 2024,
+          "path": "data/pittsburgh/2024-70557e8d2647.json.gz",
+          "count": 563
+        },
+        {
+          "year": 2025,
+          "path": "data/pittsburgh/2025-7617df56ec75.json.gz",
+          "count": 534
+        },
+        {
+          "year": 2026,
+          "path": "data/pittsburgh/2026-18254d580783.json.gz",
+          "count": 530
+        }
+      ],
+      "refreshed": "2026-11-27"
+    },
+    {
+      "name": "San Francisco",
+      "state": "CA",
+      "center": [
+        37.77,
+        -122.42
+      ],
+      "source": "DataSF · 311 Cases",
+      "url": "https://data.sfgov.org/resource/vw6y-z8j6.json",
+      "notes": "The city combines rodent and insect infestations in one building complaint subtype. Every record here is labeled mixed. Selecting rat sightings excludes these cases.",
+      "id": "san-francisco",
+      "minDate": "2010-01-26",
+      "maxDate": "2026-11-25",
+      "total": 5746,
+      "mapped": 4645,
+      "repeatedIds": 0,
+      "chunks": [
+        {
+          "year": 2010,
+          "path": "data/san-francisco/2010-019d250b532c.json.gz",
+          "count": 65
+        },
+        {
+          "year": 2011,
+          "path": "data/san-francisco/2011-24e11f6c74f7.json.gz",
+          "count": 80
+        },
+        {
+          "year": 2012,
+          "path": "data/san-francisco/2012-14f87aff6a38.json.gz",
+          "count": 128
+        },
+        {
+          "year": 2013,
+          "path": "data/san-francisco/2013-0aa512e9364e.json.gz",
+          "count": 142
+        },
+        {
+          "year": 2014,
+          "path": "data/san-francisco/2014-76393bb8023c.json.gz",
+          "count": 160
+        },
+        {
+          "year": 2015,
+          "path": "data/san-francisco/2015-e0ab4ecc79e0.json.gz",
+          "count": 243
+        },
+        {
+          "year": 2016,
+          "path": "data/san-francisco/2016-15c018c0c523.json.gz",
+          "count": 263
+        },
+        {
+          "year": 2017,
+          "path": "data/san-francisco/2017-13bc5c3cec02.json.gz",
+          "count": 302
+        },
+        {
+          "year": 2018,
+          "path": "data/san-francisco/2018-d64659c56a83.json.gz",
+          "count": 353
+        },
+        {
+          "year": 2019,
+          "path": "data/san-francisco/2019-d1ea02061076.json.gz",
+          "count": 204
+        },
+        {
+          "year": 2020,
+          "path": "data/san-francisco/2020-4091611e07cf.json.gz",
+          "count": 300
+        },
+        {
+          "year": 2021,
+          "path": "data/san-francisco/2021-302a76ad7443.json.gz",
+          "count": 397
+        },
+        {
+          "year": 2022,
+          "path": "data/san-francisco/2022-bc850d4f5682.json.gz",
+          "count": 445
+        },
+        {
+          "year": 2023,
+          "path": "data/san-francisco/2023-ff0860e0bb40.json.gz",
+          "count": 563
+        },
+        {
+          "year": 2024,
+          "path": "data/san-francisco/2024-0930346559be.json.gz",
+          "count": 680
+        },
+        {
+          "year": 2025,
+          "path": "data/san-francisco/2025-8155cd2ed028.json.gz",
+          "count": 639
+        },
+        {
+          "year": 2026,
+          "path": "data/san-francisco/2026-b4e3b55cacd4.json.gz",
+          "count": 782
+        }
+      ],
+      "refreshed": "2026-11-27"
+    },
+    {
+      "name": "Somerville",
+      "state": "MA",
+      "center": [
+        42.39,
+        -71.1
+      ],
+      "source": "City of Somerville · 311 Service, Information, and Feedback Requests",
+      "url": "https://data.somervillema.gov/resource/4pyi-uqq6.json",
+      "notes": "Includes Rats, assistance program requests and school rodent control. General program inquiries are excluded. No point coordinates are published. Included in totals and CSV.",
+      "id": "somerville",
+      "minDate": "2015-07-04",
+      "maxDate": "2026-11-23",
+      "total": 12728,
+      "mapped": 0,
+      "repeatedIds": 0,
+      "chunks": [
+        {
+          "year": 2015,
+          "path": "data/somerville/2015-6fbb10a82729.json.gz",
+          "count": 265
+        },
+        {
+          "year": 2016,
+          "path": "data/somerville/2016-9fe71eb8fe8b.json.gz",
+          "count": 593
+        },
+        {
+          "year": 2017,
+          "path": "data/somerville/2017-8c1fb8110891.json.gz",
+          "count": 635
+        },
+        {
+          "year": 2018,
+          "path": "data/somerville/2018-18be6c538309.json.gz",
+          "count": 799
+        },
+        {
+          "year": 2019,
+          "path": "data/somerville/2019-0c9e85369f6a.json.gz",
+          "count": 1045
+        },
+        {
+          "year": 2020,
+          "path": "data/somerville/2020-e7aa7cf28d50.json.gz",
+          "count": 1405
+        },
+        {
+          "year": 2021,
+          "path": "data/somerville/2021-fd77e4a8c822.json.gz",
+          "count": 2250
+        },
+        {
+          "year": 2022,
+          "path": "data/somerville/2022-742436391e17.json.gz",
+          "count": 1897
+        },
+        {
+          "year": 2023,
+          "path": "data/somerville/2023-3d7caf520cf9.json.gz",
+          "count": 1217
+        },
+        {
+          "year": 2024,
+          "path": "data/somerville/2024-932eab7e4302.json.gz",
+          "count": 907
+        },
+        {
+          "year": 2025,
+          "path": "data/somerville/2025-e051577d8466.json.gz",
+          "count": 881
+        },
+        {
+          "year": 2026,
+          "path": "data/somerville/2026-8c635af30480.json.gz",
+          "count": 834
+        }
+      ],
+      "refreshed": "2026-11-27"
+    },
+    {
+      "name": "Washington",
+      "state": "DC",
+      "center": [
+        38.9,
+        -77.02
+      ],
+      "source": "Open Data DC · Annual 311 City Service Requests",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/ServiceRequests/MapServer",
+      "notes": "Annual layers only, with rodent in the municipal service description. The 90-day and fiscal-year views repeat annual cases and are excluded. Includes inspection, treatment and vector-control requests.",
+      "id": "washington-dc",
+      "minDate": "2013-05-23",
+      "maxDate": "2026-11-26",
+      "total": 129717,
+      "mapped": 129717,
+      "repeatedIds": 0,
+      "chunks": [
+        {
+          "year": 2013,
+          "path": "data/washington-dc/2013-19deb3fb3731.json.gz",
+          "count": 202
+        },
+        {
+          "year": 2014,
+          "path": "data/washington-dc/2014-2cf1bce48406.json.gz",
+          "count": 920
+        },
+        {
+          "year": 2015,
+          "path": "data/washington-dc/2015-b24548b3dab4.json.gz",
+          "count": 1779
+        },
+        {
+          "year": 2016,
+          "path": "data/washington-dc/2016-84ffe12f7db7.json.gz",
+          "count": 3534
+        },
+        {
+          "year": 2017,
+          "path": "data/washington-dc/2017-7a920b21a2f7.json.gz",
+          "count": 5311
+        },
+        {
+          "year": 2018,
+          "path": "data/washington-dc/2018-79d54e5024a5.json.gz",
+          "count": 5716
+        },
+        {
+          "year": 2019,
+          "path": "data/washington-dc/2019-73097de98af9.json.gz",
+          "count": 6607
+        },
+        {
+          "year": 2020,
+          "path": "data/washington-dc/2020-df77e371017e.json.gz",
+          "count": 8750
+        },
+        {
+          "year": 2021,
+          "path": "data/washington-dc/2021-a353d1ec6d02.json.gz",
+          "count": 12209
+        },
+        {
+          "year": 2022,
+          "path": "data/washington-dc/2022-bbbd3fd1edc6.json.gz",
+          "count": 13477
+        },
+        {
+          "year": 2023,
+          "path": "data/washington-dc/2023-1fc6d0514ec1.json.gz",
+          "count": 17831
+        },
+        {
+          "year": 2024,
+          "path": "data/washington-dc/2024-8d6f62c28dad.json.gz",
+          "count": 16883
+        },
+        {
+          "year": 2025,
+          "path": "data/washington-dc/2025-1c989530e058.json.gz",
+          "count": 16684
+        },
+        {
+          "year": 2026,
+          "path": "data/washington-dc/2026-0db1f3f87c95.json.gz",
+          "count": 19814
+        }
+      ],
+      "refreshed": "2026-11-27"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "name": "San Francisco",
+  "state": "CA",
+  "center": [
+    37.77,
+    -122.42
+  ],
+  "source": "DataSF · 311 Cases",
+  "url": "https://data.sfgov.org/resource/vw6y-z8j6.json",
+  "notes": "The city combines rodent and insect infestations in one building complaint subtype. Every record here is labeled mixed. Selecting rat sightings excludes these cases.",
+  "id": "san-francisco",
+  "minDate": "2010-01-26",
+  "maxDate": "2026-11-25",
+  "total": 5746,
+  "mapped": 4645,
+  "repeatedIds": 0,
+  "chunks": [
+    {
+      "year": 2010,
+      "path": "data/san-francisco/2010-019d250b532c.json.gz",
+      "count": 65
+    },
+    {
+      "year": 2011,
+      "path": "data/san-francisco/2011-24e11f6c74f7.json.gz",
+      "count": 80
+    },
+    {
+      "year": 2012,
+      "path": "data/san-francisco/2012-14f87aff6a38.json.gz",
+      "count": 128
+    },
+    {
+      "year": 2013,
+      "path": "data/san-francisco/2013-0aa512e9364e.json.gz",
+      "count": 142
+    },
+    {
+      "year": 2014,
+      "path": "data/san-francisco/2014-76393bb8023c.json.gz",
+      "count": 160
+    },
+    {
+      "year": 2015,
+      "path": "data/san-francisco/2015-e0ab4ecc79e0.json.gz",
+      "count": 243
+    },
+    {
+      "year": 2016,
+      "path": "data/san-francisco/2016-15c018c0c523.json.gz",
+      "count": 263
+    },
+    {
+      "year": 2017,
+      "path": "data/san-francisco/2017-13bc5c3cec02.json.gz",
+      "count": 302
+    },
+    {
+      "year": 2018,
+      "path": "data/san-francisco/2018-d64659c56a83.json.gz",
+      "count": 353
+    },
+    {
+      "year": 2019,
+      "path": "data/san-francisco/2019-d1ea02061076.json.gz",
+      "count": 204
+    },
+    {
+      "year": 2020,
+      "path": "data/san-francisco/2020-4091611e07cf.json.gz",
+      "count": 300
+    },
+    {
+      "year": 2021,
+      "path": "data/san-francisco/2021-302a76ad7443.json.gz",
+      "count": 397
+    },
+    {
+      "year": 2022,
+      "path": "data/san-francisco/2022-bc850d4f5682.json.gz",
+      "count": 445
+    },
+    {
+      "year": 2023,
+      "path": "data/san-francisco/2023-ff0860e0bb40.json.gz",
+      "count": 563
+    },
+    {
+      "year": 2024,
+      "path": "data/san-francisco/2024-0930346559be.json.gz",
+      "count": 680
+    },
+    {
+      "year": 2025,
+      "path": "data/san-francisco/2025-8155cd2ed028.json.gz",
+      "count": 639
+    },
+    {
+      "year": 2026,
+      "path": "data/san-francisco/2026-b4e3b55cacd4.json.gz",
+      "count": 782
+    }
+  ],
+  "refreshed": "2026-11-27"
+}

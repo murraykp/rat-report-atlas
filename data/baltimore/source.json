@@ -1,0 +1,110 @@
+{
+  "name": "Baltimore",
+  "state": "MD",
+  "center": [
+    39.2904,
+    -76.6122
+  ],
+  "source": "Open Baltimore · 311 Customer Service Requests",
+  "url": "https://data.baltimorecity.gov/search?q=311%20Customer%20Service%20Requests",
+  "notes": "Resident service categories include HCD-Rodents, SW-Rat Rubout and SW-Rat Rubout Follow-up. Each follow-up with its own 311 ticket is a separate service request. Proactive city treatments and alley work orders are excluded. Dates use Baltimore local time.",
+  "id": "baltimore",
+  "minDate": "2009-12-31",
+  "maxDate": "2026-11-25",
+  "total": 145183,
+  "mapped": 145091,
+  "repeatedIds": 0,
+  "chunks": [
+    {
+      "year": 2009,
+      "path": "data/baltimore/2009-41f9922b8d4b.json.gz",
+      "count": 1
+    },
+    {
+      "year": 2010,
+      "path": "data/baltimore/2010-68ec751d2b8b.json.gz",
+      "count": 9987
+    },
+    {
+      "year": 2011,
+      "path": "data/baltimore/2011-bd0987edd91b.json.gz",
+      "count": 9468
+    },
+    {
+      "year": 2012,
+      "path": "data/baltimore/2012-e1131feb9e88.json.gz",
+      "count": 10768
+    },
+    {
+      "year": 2013,
+      "path": "data/baltimore/2013-8c2ebd581946.json.gz",
+      "count": 10678
+    },
+    {
+      "year": 2014,
+      "path": "data/baltimore/2014-505b0b561739.json.gz",
+      "count": 9969
+    },
+    {
+      "year": 2015,
+      "path": "data/baltimore/2015-5677c49d6fb7.json.gz",
+      "count": 11489
+    },
+    {
+      "year": 2016,
+      "path": "data/baltimore/2016-f3329b05796f.json.gz",
+      "count": 10245
+    },
+    {
+      "year": 2017,
+      "path": "data/baltimore/2017-05a42eac6bf5.json.gz",
+      "count": 7893
+    },
+    {
+      "year": 2018,
+      "path": "data/baltimore/2018-4ab1a2f5e2da.json.gz",
+      "count": 6619
+    },
+    {
+      "year": 2019,
+      "path": "data/baltimore/2019-e0c97b89dbbb.json.gz",
+      "count": 6377
+    },
+    {
+      "year": 2020,
+      "path": "data/baltimore/2020-721e3d9d827b.json.gz",
+      "count": 6516
+    },
+    {
+      "year": 2021,
+      "path": "data/baltimore/2021-e867fa97c368.json.gz",
+      "count": 9812
+    },
+    {
+      "year": 2022,
+      "path": "data/baltimore/2022-80a361628e90.json.gz",
+      "count": 7944
+    },
+    {
+      "year": 2023,
+      "path": "data/baltimore/2023-27d5928207d1.json.gz",
+      "count": 7389
+    },
+    {
+      "year": 2024,
+      "path": "data/baltimore/2024-4e9a7d465a1d.json.gz",
+      "count": 6757
+    },
+    {
+      "year": 2025,
+      "path": "data/baltimore/2025-b098c1473c07.json.gz",
+      "count": 6019
+    },
+    {
+      "year": 2026,
+      "path": "data/baltimore/2026-ca7abbb93322.json.gz",
+      "count": 7252
+    }
+  ],
+  "refreshed": "2026-11-27"
+}

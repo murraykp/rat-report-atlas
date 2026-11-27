@@ -1,0 +1,95 @@
+{
+  "name": "Kansas City",
+  "state": "MO",
+  "center": [
+    39.1,
+    -94.579
+  ],
+  "source": "Kansas City 311 Call Center Reported Issues and historic Service Requests",
+  "url": "https://data.kcmo.org/d/d4px-6rwg",
+  "notes": "Includes historic rat treatment and education requests (https://data.kcmo.org/d/7at3-sxhp) and the successor's Rats subtype. No matching archived records were found between June 2015 and the modern system's March 2021 start.",
+  "id": "kansas-city",
+  "minDate": "2007-01-04",
+  "maxDate": "2026-11-20",
+  "total": 11501,
+  "mapped": 11146,
+  "repeatedIds": 0,
+  "chunks": [
+    {
+      "year": 2007,
+      "path": "data/kansas-city/2007-9b6546a29fc9.json.gz",
+      "count": 583
+    },
+    {
+      "year": 2008,
+      "path": "data/kansas-city/2008-6811a71240d1.json.gz",
+      "count": 1056
+    },
+    {
+      "year": 2009,
+      "path": "data/kansas-city/2009-efded62faa6b.json.gz",
+      "count": 956
+    },
+    {
+      "year": 2010,
+      "path": "data/kansas-city/2010-3a99309832b2.json.gz",
+      "count": 996
+    },
+    {
+      "year": 2011,
+      "path": "data/kansas-city/2011-3cd4d324ed08.json.gz",
+      "count": 1047
+    },
+    {
+      "year": 2012,
+      "path": "data/kansas-city/2012-183e368a5bfb.json.gz",
+      "count": 1063
+    },
+    {
+      "year": 2013,
+      "path": "data/kansas-city/2013-263fd858b65f.json.gz",
+      "count": 979
+    },
+    {
+      "year": 2014,
+      "path": "data/kansas-city/2014-25fefbba8127.json.gz",
+      "count": 1034
+    },
+    {
+      "year": 2015,
+      "path": "data/kansas-city/2015-c420b1178ff0.json.gz",
+      "count": 392
+    },
+    {
+      "year": 2021,
+      "path": "data/kansas-city/2021-5454d88f5039.json.gz",
+      "count": 707
+    },
+    {
+      "year": 2022,
+      "path": "data/kansas-city/2022-99d5b209ca2f.json.gz",
+      "count": 714
+    },
+    {
+      "year": 2023,
+      "path": "data/kansas-city/2023-e0430d08d916.json.gz",
+      "count": 626
+    },
+    {
+      "year": 2024,
+      "path": "data/kansas-city/2024-0d75fcbe0dd9.json.gz",
+      "count": 528
+    },
+    {
+      "year": 2025,
+      "path": "data/kansas-city/2025-dd759d9849b1.json.gz",
+      "count": 476
+    },
+    {
+      "year": 2026,
+      "path": "data/kansas-city/2026-eccd4bfa0da6.json.gz",
+      "count": 344
+    }
+  ],
+  "refreshed": "2026-11-27"
+}

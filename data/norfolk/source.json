@@ -1,0 +1,60 @@
+{
+  "name": "Norfolk",
+  "state": "VA",
+  "center": [
+    36.85,
+    -76.29
+  ],
+  "source": "City of Norfolk · MyNorfolk service requests",
+  "url": "https://data.norfolk.gov/resource/nbyu-xjez.json",
+  "notes": "Rat Observed and Potential Rat Harborage have separate labels. Source provides address text without coordinates. Reports are included in totals and CSV without invented map points.",
+  "id": "norfolk",
+  "minDate": "2019-10-02",
+  "maxDate": "2026-11-24",
+  "total": 2012,
+  "mapped": 0,
+  "repeatedIds": 0,
+  "chunks": [
+    {
+      "year": 2019,
+      "path": "data/norfolk/2019-4b4f3e870556.json.gz",
+      "count": 34
+    },
+    {
+      "year": 2020,
+      "path": "data/norfolk/2020-fe25ea15e006.json.gz",
+      "count": 229
+    },
+    {
+      "year": 2021,
+      "path": "data/norfolk/2021-19d8e1696461.json.gz",
+      "count": 231
+    },
+    {
+      "year": 2022,
+      "path": "data/norfolk/2022-b9bcf8129bf0.json.gz",
+      "count": 298
+    },
+    {
+      "year": 2023,
+      "path": "data/norfolk/2023-dcf74a3044b4.json.gz",
+      "count": 329
+    },
+    {
+      "year": 2024,
+      "path": "data/norfolk/2024-f7d71af8fc24.json.gz",
+      "count": 316
+    },
+    {
+      "year": 2025,
+      "path": "data/norfolk/2025-3eabeeb446fd.json.gz",
+      "count": 280
+    },
+    {
+      "year": 2026,
+      "path": "data/norfolk/2026-f964b24fb350.json.gz",
+      "count": 295
+    }
+  ],
+  "refreshed": "2026-11-27"
+}

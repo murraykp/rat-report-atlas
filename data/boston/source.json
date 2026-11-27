@@ -1,0 +1,100 @@
+{
+  "name": "Boston",
+  "state": "MA",
+  "center": [
+    42.3601,
+    -71.0589
+  ],
+  "source": "Analyze Boston · 311 Service Requests",
+  "url": "https://data.boston.gov/dataset/311-service-requests",
+  "notes": "Annual legacy 311 files include Rodent Activity and Rat Bite. The new system includes Rat Activity. Mouse-only and general pest requests are excluded. Distinct city case IDs are retained during the system transition.",
+  "id": "boston",
+  "minDate": "2011-07-01",
+  "maxDate": "2026-11-26",
+  "total": 51803,
+  "mapped": 51182,
+  "repeatedIds": 0,
+  "chunks": [
+    {
+      "year": 2011,
+      "path": "data/boston/2011-b6ae849f9473.json.gz",
+      "count": 809
+    },
+    {
+      "year": 2012,
+      "path": "data/boston/2012-a342968b75f2.json.gz",
+      "count": 2306
+    },
+    {
+      "year": 2013,
+      "path": "data/boston/2013-961a49439643.json.gz",
+      "count": 2112
+    },
+    {
+      "year": 2014,
+      "path": "data/boston/2014-657644fb4ba4.json.gz",
+      "count": 2142
+    },
+    {
+      "year": 2015,
+      "path": "data/boston/2015-c75a93746420.json.gz",
+      "count": 1972
+    },
+    {
+      "year": 2016,
+      "path": "data/boston/2016-e7fb6d1b2577.json.gz",
+      "count": 2789
+    },
+    {
+      "year": 2017,
+      "path": "data/boston/2017-c7d8684917a9.json.gz",
+      "count": 2930
+    },
+    {
+      "year": 2018,
+      "path": "data/boston/2018-372a0aa0617f.json.gz",
+      "count": 2592
+    },
+    {
+      "year": 2019,
+      "path": "data/boston/2019-ff8c4056c327.json.gz",
+      "count": 2368
+    },
+    {
+      "year": 2020,
+      "path": "data/boston/2020-db89090d665f.json.gz",
+      "count": 3514
+    },
+    {
+      "year": 2021,
+      "path": "data/boston/2021-99bfb32b7db7.json.gz",
+      "count": 3624
+    },
+    {
+      "year": 2022,
+      "path": "data/boston/2022-f4beb1cb5d24.json.gz",
+      "count": 4292
+    },
+    {
+      "year": 2023,
+      "path": "data/boston/2023-35675d4e8269.json.gz",
+      "count": 3946
+    },
+    {
+      "year": 2024,
+      "path": "data/boston/2024-36c83d2810ef.json.gz",
+      "count": 5036
+    },
+    {
+      "year": 2025,
+      "path": "data/boston/2025-75d2ee78c99b.json.gz",
+      "count": 5228
+    },
+    {
+      "year": 2026,
+      "path": "data/boston/2026-1d369253cb02.json.gz",
+      "count": 6143
+    }
+  ],
+  "refreshed": "2026-11-27"
+}

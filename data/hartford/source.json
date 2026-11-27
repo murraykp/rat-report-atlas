@@ -1,0 +1,80 @@
+{
+  "name": "Hartford",
+  "state": "CT",
+  "center": [
+    41.76,
+    -72.68
+  ],
+  "source": "City of Hartford · Service Requests",
+  "url": "https://utility.arcgis.com/usrsvcs/servers/fa056981accc4bb993ff2f85573bf7dd/rest/services/Service_Requests_2015_to_Current/FeatureServer",
+  "notes": "Annual layers of externally reported rodent complaints. Uses the city record number across layers and the published opened date. Geometry comes directly from the city layer.",
+  "id": "hartford",
+  "minDate": "2015-07-06",
+  "maxDate": "2026-11-02",
+  "total": 2070,
+  "mapped": 2035,
+  "repeatedIds": 0,
+  "chunks": [
+    {
+      "year": 2015,
+      "path": "data/hartford/2015-c62970f28ac3.json.gz",
+      "count": 48
+    },
+    {
+      "year": 2016,
+      "path": "data/hartford/2016-6e22056bc672.json.gz",
+      "count": 131
+    },
+    {
+      "year": 2017,
+      "path": "data/hartford/2017-0e8a1f118357.json.gz",
+      "count": 126
+    },
+    {
+      "year": 2018,
+      "path": "data/hartford/2018-f439330384ec.json.gz",
+      "count": 144
+    },
+    {
+      "year": 2019,
+      "path": "data/hartford/2019-4b11a81b847b.json.gz",
+      "count": 159
+    },
+    {
+      "year": 2020,
+      "path": "data/hartford/2020-41c20141dfa7.json.gz",
+      "count": 190
+    },
+    {
+      "year": 2021,
+      "path": "data/hartford/2021-15ecf9649922.json.gz",
+      "count": 165
+    },
+    {
+      "year": 2022,
+      "path": "data/hartford/2022-65ba5ebc5631.json.gz",
+      "count": 204
+    },
+    {
+      "year": 2023,
+      "path": "data/hartford/2023-abd16677cbe9.json.gz",
+      "count": 229
+    },
+    {
+      "year": 2024,
+      "path": "data/hartford/2024-991768c751b0.json.gz",
+      "count": 245
+    },
+    {
+      "year": 2025,
+      "path": "data/hartford/2025-53a5c59ee41a.json.gz",
+      "count": 209
+    },
+    {
+      "year": 2026,
+      "path": "data/hartford/2026-76cd2dabaa82.json.gz",
+      "count": 220
+    }
+  ],
+  "refreshed": "2026-11-27"
+}

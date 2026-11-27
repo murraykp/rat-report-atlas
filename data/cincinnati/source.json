@@ -1,0 +1,125 @@
+{
+  "name": "Cincinnati",
+  "state": "OH",
+  "center": [
+    39.103,
+    -84.512
+  ],
+  "source": "Cincinnati 311 (Non-Emergency) Service Requests",
+  "url": "https://data.cincinnati-oh.gov/d/gcej-gmiw",
+  "notes": "Includes rat service codes and specifically labeled rodent complaints in food, restaurant and school settings. Mouse-only and mixed insect reports are excluded.",
+  "id": "cincinnati",
+  "minDate": "2006-07-10",
+  "maxDate": "2026-11-25",
+  "total": 5274,
+  "mapped": 5274,
+  "repeatedIds": 0,
+  "chunks": [
+    {
+      "year": 2006,
+      "path": "data/cincinnati/2006-61dbd2827e90.json.gz",
+      "count": 10
+    },
+    {
+      "year": 2007,
+      "path": "data/cincinnati/2007-e2f5468d5902.json.gz",
+      "count": 232
+    },
+    {
+      "year": 2008,
+      "path": "data/cincinnati/2008-522d6d7a0ce0.json.gz",
+      "count": 248
+    },
+    {
+      "year": 2009,
+      "path": "data/cincinnati/2009-91157939449a.json.gz",
+      "count": 213
+    },
+    {
+      "year": 2010,
+      "path": "data/cincinnati/2010-bac77579c077.json.gz",
+      "count": 294
+    },
+    {
+      "year": 2011,
+      "path": "data/cincinnati/2011-20e7416d0d48.json.gz",
+      "count": 227
+    },
+    {
+      "year": 2012,
+      "path": "data/cincinnati/2012-ca993d717676.json.gz",
+      "count": 235
+    },
+    {
+      "year": 2013,
+      "path": "data/cincinnati/2013-a7d879ebd67c.json.gz",
+      "count": 319
+    },
+    {
+      "year": 2014,
+      "path": "data/cincinnati/2014-895faabfd79b.json.gz",
+      "count": 239
+    },
+    {
+      "year": 2015,
+      "path": "data/cincinnati/2015-56b2455b7b65.json.gz",
+      "count": 209
+    },
+    {
+      "year": 2016,
+      "path": "data/cincinnati/2016-e2575e103c56.json.gz",
+      "count": 293
+    },
+    {
+      "year": 2017,
+      "path": "data/cincinnati/2017-24514bbc17a9.json.gz",
+      "count": 290
+    },
+    {
+      "year": 2018,
+      "path": "data/cincinnati/2018-ba8b6acc86ac.json.gz",
+      "count": 301
+    },
+    {
+      "year": 2019,
+      "path": "data/cincinnati/2019-01c0f05f3311.json.gz",
+      "count": 302
+    },
+    {
+      "year": 2020,
+      "path": "data/cincinnati/2020-4fde30682d10.json.gz",
+      "count": 277
+    },
+    {
+      "year": 2021,
+      "path": "data/cincinnati/2021-113386fb3b58.json.gz",
+      "count": 326
+    },
+    {
+      "year": 2022,
+      "path": "data/cincinnati/2022-4f27174ea220.json.gz",
+      "count": 271
+    },
+    {
+      "year": 2023,
+      "path": "data/cincinnati/2023-4ec3f0bc7b5b.json.gz",
+      "count": 259
+    },
+    {
+      "year": 2024,
+      "path": "data/cincinnati/2024-bf9e9d0b5997.json.gz",
+      "count": 228
+    },
+    {
+      "year": 2025,
+      "path": "data/cincinnati/2025-3e21b6cc41e9.json.gz",
+      "count": 225
+    },
+    {
+      "year": 2026,
+      "path": "data/cincinnati/2026-463d15674241.json.gz",
+      "count": 276
+    }
+  ],
+  "refreshed": "2026-11-27"
+}
