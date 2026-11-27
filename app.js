@@ -404,6 +404,9 @@ function bindControls() {
   document.addEventListener('pointerdown',event=>{
     if(!el('city-picker').contains(event.target))el('city-picker').open=false;
   });
+  el('city-picker').addEventListener('focusout',event=>{
+    if(event.relatedTarget&&!el('city-picker').contains(event.relatedTarget))el('city-picker').open=false;
+  });
   el('city-picker').addEventListener('keydown',event=>{
     if(event.key==='Escape'){el('city-picker').open=false;el('city-picker').querySelector('summary').focus();}
   });
